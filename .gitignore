@@ -1,0 +1,10 @@
+node_modules/
+dist/
+shots/
+.cache/
+__pycache__/
+.mypy_cache/
+.ruff_cache/
+.venv/
+.DS_Store
+.pytest_cache/

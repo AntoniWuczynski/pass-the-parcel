@@ -1,0 +1,80 @@
+[project]
+name = "pass-the-parcel"
+version = "0.0.0"
+description = "The scripts that travel inside the skill. They run on a bare Python 3.9 and need nothing installed."
+requires-python = ">=3.9"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "basedpyright==1.40.2",
+    "mypy==2.4.1",
+    "pytest==9.2.0",
+    "ruff==0.17.3",
+]
+
+[tool.uv]
+package = false
+exclude-newer = "7 days"
+required-version = ">=0.13.2"
+
+# The scripts have to run on old machines, the tools that check them do not.
+[tool.uv.dependency-groups]
+dev = { requires-python = ">=3.13" }
+
+[tool.mypy]
+strict = true
+warn_unreachable = true
+disallow_any_explicit = true
+disallow_any_unimported = true
+disallow_any_decorated = true
+mypy_path = "skill/pass-the-parcel/scripts"
+exclude = ["^node_modules/", "^dist/", "^\\.cache/", "^tools/cutfont\\.py$"]
+enable_error_code = [
+    "ignore-without-code",
+    "redundant-expr",
+    "truthy-bool",
+    "possibly-undefined",
+    "explicit-override",
+    "exhaustive-match",
+    "deprecated",
+    "unused-awaitable",
+    "mutable-override",
+]
+
+[tool.basedpyright]
+typeCheckingMode = "recommended"
+failOnWarnings = true
+enableTypeIgnoreComments = false
+reportUnnecessaryTypeIgnoreComment = "error"
+reportExplicitAny = "error"
+reportIgnoreCommentWithoutRule = "error"
+reportImplicitOverride = "error"
+pythonVersion = "3.9"
+extraPaths = ["skill/pass-the-parcel/scripts"]
+include = ["skill", "tools", "tests"]
+exclude = ["**/node_modules", "dist", ".cache", "tools/cutfont.py"]
+
+[tool.ruff]
+required-version = "==0.17.3"
+line-length = 180
+target-version = "py39"
+extend-exclude = ["dist", ".cache"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "ANN", "BLE", "S", "PGH", "RUF", "TID", "RET", "ARG", "ERA", "PL", "SLF"]
+# Curly quotes and dashes are what these scripts are looking for, and their numbers are explained by the words around them.
+ignore = ["RUF001", "RUF002", "RUF003", "PLR2004", "PLR0911", "PLR0912", "PLR0914", "PLR0915"]
+
+[tool.ruff.lint.flake8-tidy-imports.banned-api]
+"typing.Any".msg = "Any is banned: type it precisely (TypedDict, Protocol, generics, Literal)"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S603"]
+"tools/cutfont.py" = ["ALL"]
+
+[tool.pytest]
+testpaths = ["tests"]
+pythonpath = ["skill/pass-the-parcel/scripts"]
+strict = true
+addopts = ["-p", "no:pastebin"]

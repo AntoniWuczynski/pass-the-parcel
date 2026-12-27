@@ -1,0 +1,19 @@
+{
+  "name": "pass-the-parcel",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.7.0",
+  "scripts": {
+    "build": "node tools/build.ts",
+    "check": "tsc --noEmit && tsc -p tools",
+    "shot": "node tools/shot.ts"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.0",
+    "typescript": "6.0.3",
+    "world-atlas": "2.0.2",
+    "zod": "4.6.7"
+  }
+}
