@@ -77,4 +77,5 @@ Then write to them, in a few lines and in their language. It is a present and it
 1. the link, and that it wants sound
 2. where you got it from, which means which chats and which months, your memory or their answers, and plainly how thin that was
 3. what evidence.py said about passwords, if it said anything
-4. that you will change whatever they like, and what would make it richer: on a paid plan letting you search past chats, or for exact numbers an export (Settings, Privacy, Export data). Say this once, and only now.
+4. in Claude Code, that `said.txt`, `said.jsonl` and `notes.md` in the folder `parcel` hold a copy of what they typed this year, and that you will delete the three if they like, because the page does not need them
+5. that you will change whatever they like, and what would make it richer: on a paid plan letting you search past chats, or for exact numbers an export (Settings, Privacy, Export data). Say this once, and only now.

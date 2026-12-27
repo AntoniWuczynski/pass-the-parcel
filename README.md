@@ -2,17 +2,17 @@
 
 A skill for Claude that turns a year of talking to it into a game of pass the parcel. The music stops, a layer of wrapping paper comes off, and underneath is a chapter about you, cut out of paper: what you asked, what you gave up, the letter you waited 169 days for. There is a goose.
 
-It is for anybody. You need no code, no paid plan and no preparation. In the Claude app you get a private page with its own link, in Claude Code a file that opens in your browser.
+It is for anybody. In the Claude app you need no code, no paid plan and no preparation, and you get a private page with its own link. In Claude Code you get a file that opens in your browser.
 
 ![Twelve pages out of the parcel for Juno, who is made up](examples/juno.jpg)
 
 ## Use it
 
-1. Get the file `pass-the-parcel.skill`.
-2. In the Claude app, start a new chat and put the file in it, like any other attachment. In Claude Code, run `unzip pass-the-parcel.skill -d ~/.claude/skills`.
+1. Download [pass-the-parcel.skill](https://github.com/AntoniWuczynski/pass-the-parcel/releases/latest/download/pass-the-parcel.skill).
+2. In the Claude app, start a new chat and put the file in it, like any other attachment. In Claude Code, run `unzip -o ~/Downloads/pass-the-parcel.skill -d ~/.claude/skills`.
 3. Say **"make me my year"**, in any language.
 
-That is all. In the app the file works for that one chat. To have it at hand next December, open [your skills](https://claude.ai/customize/skills/yours), press Add, choose Upload skill, or Upload plugin if that is what the menu offers, and pick the file. If you cannot find that page, look for Plugins or Customize in the sidebar. If Claude says that it cannot run code, turn on code execution in the settings, under Capabilities.
+That is all. In the app the file works for that one chat. To have it at hand next December, open [your skills](https://claude.ai/customize/skills/yours), press Add, choose Upload skill, or Upload plugin if that is what the menu offers, and pick the file. If you cannot find that page, look for Plugins or Customize in the sidebar. If Claude says that it cannot run code, turn on code execution in the settings, under Capabilities. The switch may also be called Create and edit files.
 
 What it is made from depends on what Claude can see:
 
@@ -23,7 +23,15 @@ What it is made from depends on what Claude can see:
 | Claude app, free plan | what Claude remembers about you, or your answers to a few quick questions |
 | Any of them | an export of your data, if you have one. Nobody will ask you for it first |
 
-Every number says how it is known: counted, estimated, told by you, or an opinion. Read the parcel once by yourself before you show it to anybody.
+Every number says how it is known: counted, estimated, told by you, or an opinion.
+
+## Where your words go
+
+- Claude reads your chats, or what you typed, like anything else you send it. In Claude Code that covers every project on this computer.
+- There, and in an export, a script blacks out what looks like a password, a key or an account number before Claude reads it. It cannot recognise every one.
+- In Claude Code a copy of what you typed stays in the folder `parcel` in your home folder until you delete it.
+- The page in the Claude app is private until you share it. From Claude Code nothing is published unless you say yes.
+- Whoever gets the page can read all of it, so read it once by yourself before you pass it on.
 
 ## Work on it
 
