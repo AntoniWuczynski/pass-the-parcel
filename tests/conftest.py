@@ -66,7 +66,15 @@ SCHEMA = {
                         },
                         "required": ["kind", "pages"],
                         "additionalProperties": False,
-                    }
+                    },
+                    {
+                        "type": "object",
+                        "properties": {
+                            "kind": {"type": "string", "const": "zoo"},
+                            "pages": {"type": "array", "items": {"type": "object", "properties": {"view": {"type": "string", "const": "gate"}, "title": LINE}}},
+                        },
+                        "required": ["kind", "pages"],
+                    },
                 ]
             },
         },

@@ -65,7 +65,7 @@ Write `parcel/parcel.json`:
 
 The page is one large file: never read it, print it or type it out. It has been tried on phones and computers with all sorts of words in it, so you do not have to open it in a browser of your own and take pictures.
 
-Then go through your JSON once as a stranger who has been sent the link. Whatever would embarrass this person or anybody else in it goes.
+Then go through your JSON, and the topics in `counts.json`, once as a stranger who has been sent the link. Whatever would embarrass this person or anybody else goes.
 
 ## 5. Hand it over
 

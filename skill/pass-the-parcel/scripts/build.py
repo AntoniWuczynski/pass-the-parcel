@@ -278,7 +278,7 @@ MACHINE = (
 
 
 def private(content: Table) -> Iterator[tuple[bool, Problem]]:
-    for where, said in strings(content):
+    for where, said in (*strings(content), *(("counts.topics", name) for name in table(at(content, "counts.topics")))):
         if where.endswith(".d") or re.fullmatch(r"[\d:-]+", said):
             continue
         for what, worst, pattern in PRIVATE:
@@ -365,7 +365,7 @@ def main() -> int:
         content = table(load(source))
         counts = content.get("counts")
         if isinstance(counts, str):
-            content["counts"] = load(source.parent / counts)
+            content["counts"] = load(source.parent / Path(counts).name)
     except json.JSONDecodeError as e:
         print(f"{source} is not JSON yet: {e}")
         return 1
@@ -375,6 +375,9 @@ def main() -> int:
 
     if ui := translated(content):
         content["ui"] = ui
+    # In Claude Code the topics are the names of folders, and whoever gets the page can read them. Only a heap shows them.
+    if not any(table(layer).get("kind") == "heap" for layer in items(content.get("layers"))):
+        _ = table(content.get("counts")).pop("topics", None)
     checker = Checker(table(load(ASSETS / "schema.json")))
     wrong = list(checker.check(content, checker.schema))
     wrong = wrong or list(order(content, checker)) + list(topics(content))

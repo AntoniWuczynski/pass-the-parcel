@@ -143,6 +143,22 @@ def test_counts_can_live_in_their_own_file(desk: Desk) -> None:
     assert '"pianos":[1,2]' in desk.page
 
 
+def test_counts_come_from_beside_the_parcel_and_from_nowhere_else(desk: Desk) -> None:
+    _ = desk.source.parent.parent.joinpath("elsewhere.json").write_text(json.dumps({"topics": {"pianos": [1, 2]}}))
+    code, said = desk.build(parcel(counts="../elsewhere.json"))
+    assert code == 1
+    assert "Cannot read that" in said
+
+
+def test_topics_stay_out_of_a_page_that_does_not_show_them(desk: Desk) -> None:
+    counts: Table = {"topics": {"a secret project": [1, 2]}}
+    _ = desk.build(parcel(counts=counts))
+    assert "a secret project" in desk.page
+    code, _ = desk.build(parcel(layers=[{"kind": "zoo", "pages": [{"view": "gate", "title": "Closed"}]}], counts=counts))
+    assert code == 0
+    assert "a secret project" not in desk.page
+
+
 @pytest.mark.parametrize(
     ("content", "expected"),
     [
@@ -162,6 +178,7 @@ def test_counts_can_live_in_their_own_file(desk: Desk) -> None:
         (parcel(layers=[{"kind": "haep", "pages": []}]), "Did you mean heap?"),
         (parcel(counts={"topics": {str(n): [1] for n in range(10)}}), "there are colours for 9"),
         (parcel(pile(source="password: Hunter2!!")), "a password, key or token"),
+        (parcel(counts={"topics": {"pwd=Hunter2!!": [1]}}), "counts.topics: looks like it has a password, key or token in it"),
         (parcel(pile(thing="lof")), 'there is no "lof" here. Did you mean loaf?'),
         (parcel(pile(thing={"part": []})), '"parts" is missing'),
         (parcel(pile(torn=9, all=3)), '"torn" is 9 and "all" is 3, which cannot be'),
@@ -181,6 +198,7 @@ def test_mistakes_are_named_and_stop_the_build(desk: Desk, content: Table | str,
     ("content", "expected"),
     [
         (parcel(pile(source="write to juno@example.com")), "an email address"),
+        (parcel(pile(source="my password is a mountain in Wales")), "looks like it has a password in it"),
         (parcel(pile(proof="counted")), 'says "counted" and has no "source"'),
         (parcel(pile(title="A year \u2014 a heap")), "has a long dash"),
         (parcel(pile(title="A vibrant heap")), "sounds like a machine wrote it"),
