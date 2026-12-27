@@ -39,4 +39,4 @@ node tools/things.ts                             the library of things, in shots
 
 [DESIGN.md](DESIGN.md) says how the page is made and what a new kind of chapter has to do. The tools that take pictures expect macOS and the browsers that Playwright keeps in its cache.
 
-Not affiliated with Anthropic or Spotify. The typefaces are cut from [Archivo](https://github.com/Omnibus-Type/Archivo) and [Połtawski Nowy](https://github.com/kosmynkab/Poltawski-Nowy), both under the SIL Open Font License. The coastlines are by [Natural Earth](https://www.naturalearthdata.com), in the public domain.
+Not affiliated with Anthropic or Spotify. The typefaces are cut from [Archivo](https://github.com/Omnibus-Type/Archivo) and [Połtawski Nowy](https://github.com/kosmynkab/Poltawski-Nowy), both under the SIL Open Font License. The way the edges of the paper are worked out comes from [tiny-sdf](https://github.com/mapbox/tiny-sdf) by Mapbox, and [zod](https://github.com/colinhacks/zod) checks what goes into the page. The coastlines are by [Natural Earth](https://www.naturalearthdata.com), in the public domain. The licences are in every page, at the top of its source.

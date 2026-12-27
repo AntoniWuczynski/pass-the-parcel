@@ -24,9 +24,17 @@ const bundle = async (entry: string): Promise<string> => {
   return outputFiles[0]?.text ?? '';
 };
 
+const licences = [
+  'The page contains two typefaces, cut up and trimmed, and two small libraries.',
+  read('src/fonts/OFL-Archivo.txt'), read('src/fonts/OFL-PoltawskiNowy.txt'), `zod\n\n${read('node_modules/zod/LICENSE')}`, `tiny-sdf\n\n${read('src/licences/tiny-sdf.txt')}`,
+].join('\n\n----------------------------------------\n\n');
+if (licences.includes('-->')) throw new Error('A licence would end the comment that it stands in');
+
 const [css, js] = await Promise.all([bundle('src/page/style.css'), bundle('src/main.ts')]);
 const page = read('src/page/index.html')
   .replace('<!-- style -->', () => `<style>${css}</style>`)
+  // The page is what gets passed on, and the licences have to go with it.
+  .replace('<!-- licences -->', () => `<!--\n${licences}\n-->`)
   .replace('<!-- script -->', () => `<script>${js}</script>`);
 
 // The sources import each other the way a browser would, so node needs them in one piece as well.
@@ -46,10 +54,7 @@ for (const code of translated) {
   const wrong = untranslated(Object.assign({}, ...Object.values(WORDS)), table(join(translations, `${code}.json`)));
   if (wrong.length) throw new Error(`${code}: ${wrong.join(', ')}`);
 }
-writeFileSync(join(skill, 'assets/LICENCES.txt'), [
-  'The page contains two typefaces, cut up and trimmed, and one small library.',
-  read('src/fonts/OFL-Archivo.txt'), read('src/fonts/OFL-PoltawskiNowy.txt'), `zod\n\n${read('node_modules/zod/LICENSE')}`,
-].join('\n\n----------------------------------------\n\n'));
+writeFileSync(join(skill, 'assets/LICENCES.txt'), licences);
 mkdirSync(join(skill, 'references/chapters'), { recursive: true });
 const kinds: string[] = [];
 for (const [kind, takes] of signatures(schema)) {

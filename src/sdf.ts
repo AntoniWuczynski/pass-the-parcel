@@ -21,6 +21,7 @@ export interface Shape {
 const PAGE = 2048;
 const FAR = 1e20;
 
+/** This and the two after it follow tiny-sdf by Mapbox (licences/tiny-sdf.txt). */
 const transform1d = (grid: Float64Array, offset: number, stride: number, n: number, f: Float64Array, v: Uint16Array, z: Float64Array): void => {
   v[0] = 0;
   z[0] = -FAR;
