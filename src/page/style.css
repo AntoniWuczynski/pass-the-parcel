@@ -1,0 +1,217 @@
+@font-face { font-family: Scissors; src: url(../fonts/scissors.woff2) format('woff2'); font-weight: 900; font-display: block; }
+@font-face { font-family: 'Scissors Narrow'; src: url(../fonts/scissors-narrow.woff2) format('woff2'); font-weight: 900; font-display: block; }
+@font-face { font-family: Poltawski; src: url(../fonts/text.woff2) format('woff2'); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: Poltawski; src: url(../fonts/text-italic.woff2) format('woff2'); font-weight: 400 700; font-style: italic; font-display: swap; }
+
+:root {
+  --ground: #17505c;
+  --edge: clamp(18px, 3.6vmin, 56px);
+  /* Small type, buttons and ruled lines grow a little on a very large screen. */
+  --note: clamp(17px, calc(11px + .68vh), 23px);
+  --bit: clamp(46px, 4.4vmin, 62px);
+  --row: clamp(31px, calc(15px + 1.8vh), 44px);
+  /* From 0 to 1, how much the words on a page have to give way to fit. */
+  --snug: 0;
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  /* What the scissors have not cut comes from the heaviest letters the reader's own machine has. The script reads this list. */
+  --others: 'Arial Black', 'Hiragino Sans', 'PingFang SC', 'Noto Sans CJK JP', 'Noto Sans', system-ui, sans-serif;
+  --wide: Scissors, var(--others);
+  --narrow: 'Scissors Narrow', var(--others);
+  color-scheme: only light;
+}
+/* The same sign is not drawn the same way in all of these. Their own Cyrillic letters are as wide as a sign, so those come from elsewhere. */
+:root:lang(ja) { word-break: auto-phrase; --others: 'Arial Black', 'Hiragino Sans', 'Yu Gothic', 'Noto Sans CJK JP', system-ui, sans-serif; }
+:root:lang(ko) { --others: 'Arial Black', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans CJK KR', system-ui, sans-serif; }
+:root:lang(zh) { --others: 'Arial Black', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+:root:lang(zh-TW), :root:lang(zh-HK), :root:lang(zh-Hant) { --others: 'Arial Black', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans CJK TC', system-ui, sans-serif; }
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; overflow: hidden; overscroll-behavior: none; background: var(--ground); }
+body { font: 400 18px/1.45 Poltawski, Georgia, serif; font-variant-numeric: lining-nums; color: #fff; -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; }
+.wait { position: absolute; left: var(--edge); bottom: var(--edge); font-style: italic; animation: late .5s 1s both; }
+@keyframes late { from { opacity: 0; } }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; display: block; }
+#show { position: fixed; inset: 0; pointer-events: none; }
+button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; pointer-events: auto; }
+:focus-visible { outline: 3px solid #fff; outline-offset: 3px; box-shadow: 0 0 0 8px #241331; }
+
+/* Words. The browser lays the headline out, WebGL cuts it from paper, so the text itself is there but unseen. */
+.beat { position: absolute; inset: calc(var(--edge) + 34px) var(--edge) calc(var(--edge) + 52px); display: flex; pointer-events: none; --fit: 1; }
+.words { max-width: min(46vw, calc(90vh + 14vh * var(--snug))); align-self: center; min-width: 0; }
+.at-right { justify-content: flex-end; }
+.at-top, .at-bottom, .at-centre { justify-content: center; text-align: center; }
+.at-top .words, .at-bottom .words { max-width: min(88vw, 150vh); }
+.at-centre .words { max-width: min(86vw, 140vh); }
+.at-top .words, .at-high-left .words, .at-high-right .words { align-self: flex-start; }
+.at-bottom .words, .at-low-left .words, .at-low-right .words { align-self: flex-end; }
+.at-high-right, .at-low-right { justify-content: flex-end; }
+.cut { font: 900 1em/.98 var(--wide); color: transparent; font-feature-settings: 'calt' 0; letter-spacing: -.005em; word-spacing: .07em; white-space: pre-line; word-break: keep-all; text-wrap: balance; user-select: text; }
+.cut.by-hand { white-space: pre; }
+.cut.narrow { font-family: var(--narrow); letter-spacing: 0; word-spacing: .12em; line-height: 1; }
+.cut:dir(rtl) { line-height: 1.2; }
+.cut em { font-style: normal; }
+.cut::selection, .cut em::selection { background: #ffffff55; }
+.xl { font-size: calc(var(--fit) * clamp(56px, min(12vw, 19vh), 300px)); }
+.l { font-size: calc(var(--fit) * clamp(42px, min(6.6vw, 11.5vh), 190px)); }
+.m { font-size: calc(var(--fit) * clamp(32px, min(4.6vw, 8vh), 130px)); }
+.s { font-size: calc(var(--fit) * clamp(23px, min(2.7vw, 5vh), 76px)); }
+.copy { --size: clamp(17px, calc(12px + .62vw + .35vh), 36px); color: var(--text); font-size: calc(var(--size) + (14px - var(--size)) * var(--snug)); line-height: calc(1.45 - .11 * var(--snug)); max-width: calc(31em + 6em * var(--snug)); text-wrap: pretty; }
+.cut + .copy { margin-top: calc(.95em - .35em * var(--snug)); }
+:where(:root:not(.tall)) .at-high-left { top: calc(var(--edge) + clamp(48px, 8vh, 96px)); }
+.at-top, .deep { top: calc(var(--edge) + 48px); }
+/* Below the page's own buttons, and next to them down to the edge. */
+:where(:root:not(.tall)) .deep.at-right { top: calc(var(--edge) + var(--bit) + 12px); }
+:where(:root:not(.tall)) .deep:is(.at-left, .at-high-left) { bottom: max(var(--edge), env(safe-area-inset-bottom)); }
+/* Too many words to stand in the middle, so they begin as high up as they may. */
+:where(:root:not(.tall)) .deep:is(.at-left, .at-right) .words { align-self: flex-start; }
+.copy.long { max-height: var(--room); overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; pointer-events: auto; padding-bottom: 1.4em; mask-image: linear-gradient(#000 calc(100% - 2.2em), transparent); }
+.copy p + p { margin-top: calc(.7em - .2em * var(--snug)); }
+.at-centre .copy, .at-top .copy, .at-bottom .copy { margin-inline: auto; }
+.copy, .proof { opacity: 0; transform: translateY(14px); transition: opacity .5s var(--ease), transform .8s var(--ease); }
+.here .copy { opacity: 1; transform: none; transition-delay: .32s; }
+.here .proof { opacity: 1; transform: rotate(var(--lean, -1.5deg)); transition-delay: .55s; }
+.gone .copy, .gone .proof { opacity: 0; transform: translateX(-26px); transition: opacity .22s, transform .3s ease-in; transition-delay: 0s; }
+
+/* How a thing is known. */
+.proof { position: relative; margin-top: calc(1.1em - .4em * var(--snug)); padding: 5px 15px 6px; font-size: calc(var(--note) - 2px); line-height: 1.35; background: #fff; color: #241331; clip-path: polygon(2% 8%, 97% 0, 100% 88%, 4% 100%); }
+.proof::before { content: ''; position: absolute; inset: -9px; }
+.proof.counted { font-weight: 650; }
+.proof.estimated { background: #ffd166; clip-path: polygon(0 14%, 8% 0, 92% 5%, 100% 50%, 93% 98%, 6% 100%); --lean: 1.2deg; padding-inline: 19px; }
+.proof.told { background: #bfe8d3; clip-path: polygon(0 6%, 96% 0, 100% 80%, 94% 100%, 3% 94%); --lean: 1.6deg; }
+.proof.opinion { background: #ffb6cf; font-style: italic; clip-path: polygon(3% 0, 100% 10%, 95% 100%, 0 90%); --lean: -2.4deg; }
+.proof.shy { background: #fff; }
+.proof.shy:where(.counted) { background: #cfe7f5; }
+.proof:hover { background: #241331; color: #fff; }
+
+/* Buttons laid over the picture, and the slip that explains it. */
+.props.off { visibility: hidden; }
+.spot { position: absolute; top: 0; left: 0; touch-action: none; }
+.spot[hidden] { display: none; }
+.spot.goose { z-index: 1; }
+.slip { position: absolute; top: 0; left: 0; width: max-content; padding: 12px 18px 14px; font-size: var(--note); line-height: 1.4; background: #fff; color: #241331; clip-path: polygon(.8% 3%, 99% 0, 100% 97%, 0 100%); opacity: 0; visibility: hidden; transition: opacity .18s, visibility .18s; pointer-events: none; text-wrap: pretty; overflow-wrap: break-word; }
+.slip.here { opacity: 1; visibility: visible; }
+.slip p + p { margin-top: .5em; }
+
+/* Gaps for the reader to fill in. */
+.replies { position: absolute; display: flex; flex-direction: column; justify-content: center; gap: clamp(8px, 2vh, 22px); opacity: 0; visibility: hidden; transition: opacity .3s, visibility .3s; }
+.replies.here { opacity: 1; visibility: visible; transition-delay: .45s; }
+.reply { display: block; padding: 14px 22px 16px; color: #241331; pointer-events: auto; cursor: text; }
+.reply q { display: block; font: 900 clamp(17px, 2.5vh, 38px)/1.1 var(--narrow); color: #2c5bd4; }
+.reply textarea { display: block; width: 100%; margin-top: 8px; padding: 0; border: 0; border-radius: 0; background: repeating-linear-gradient(#fff0 0 calc(var(--row) - 2px), #cfe7f5 calc(var(--row) - 2px) var(--row)); font: italic 500 calc(var(--row) * .61)/var(--row) Poltawski, Georgia, serif; color: #241331; resize: none; outline: none; }
+.reply textarea::placeholder { color: #6d6387; }
+.replies .start { flex: none; font-size: calc(var(--row) * .58); align-self: flex-start; padding-inline: 24px; background: #241331; color: #fff; }
+
+.layer-name { position: absolute; top: calc(var(--edge) + 5px + 1em); left: var(--edge); transform: translateY(-50%); font-style: italic; font-size: var(--note); line-height: 1.2; max-width: calc(100% - var(--edge) * 2 - 142px); text-wrap: balance; --pad: 9px; margin: 0 calc(-1 * var(--pad)); padding: .4em var(--pad); background: var(--ground); clip-path: polygon(0 6%, 98% 0, 100% 94%, 2% 100%); }
+.layer-name:empty { display: none; }
+.top { position: absolute; top: var(--edge); right: var(--edge); display: flex; gap: 8px; transition: opacity .5s .4s, visibility .5s .4s; }
+.covered .top { opacity: 0; visibility: hidden; }
+.bar { position: absolute; right: max(var(--edge), var(--corner)); bottom: max(var(--edge), env(safe-area-inset-bottom)); display: flex; align-items: center; gap: 12px; opacity: 0; visibility: hidden; transition: opacity .4s, visibility .4s; }
+.bar.here { opacity: 1; visibility: visible; }
+/* White paper on a dark mat, so that one or the other shows on any ground. */
+.bit, .steps { position: relative; isolation: isolate; color: #241331; }
+.bit::before, .bit::after, .steps::before, .steps::after { content: ''; position: absolute; z-index: -1; inset: 0; background: #fff; clip-path: polygon(4% 6%, 95% 0, 100% 93%, 8% 100%); transition: background .15s; }
+.bit::before, .steps::before { inset: -2.5px; background: #241331; }
+.bit:nth-child(even)::before, .bit:nth-child(even)::after { clip-path: polygon(0 3%, 93% 8%, 98% 100%, 5% 95%); }
+.steps::before, .steps::after { clip-path: polygon(0 8%, 99% 0, 100% 92%, 1% 100%); }
+.bit { width: var(--bit); height: var(--bit); padding: calc(var(--bit) * .24); transition: color .15s; }
+.bit svg { display: block; width: 100%; height: 100%; fill: currentColor; }
+.bit:hover { color: #fff; }
+.bit:hover::after { background: #241331; }
+.bit:hover::before { background: #fff; }
+.bit.next { width: calc(var(--bit) * 1.6); height: calc(var(--bit) * 1.22); padding: calc(var(--bit) * .28) calc(var(--bit) * .48); }
+.steps { display: flex; gap: 5px; padding: 8px 11px; }
+.steps:has(> :only-child) { display: none; }
+.steps i { width: 8px; height: 12px; background: currentColor; opacity: .22; clip-path: polygon(10% 0, 100% 12%, 88% 100%, 0 90%); transition: opacity .3s; }
+.steps i.done { opacity: 1; }
+.prompt { position: absolute; left: calc(50% + 46px); top: calc(var(--edge) + 68px); padding: 10px 20px 11px; background: #241331; color: #fff; clip-path: polygon(1% 10%, 99% 0, 100% 90%, 0 100%); opacity: 0; visibility: hidden; transition: opacity .5s, visibility .5s; width: max-content; max-width: min(24em, calc(50vw - 60px)); text-wrap: balance; }
+.prompt.low { inset: auto auto max(var(--edge), env(safe-area-inset-bottom)) var(--edge); max-width: calc(100vw - 2 * var(--edge)); }
+.prompt.here { opacity: 1; visibility: visible; }
+
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.cover { position: absolute; inset: auto var(--edge) max(var(--edge), env(safe-area-inset-bottom)); }
+.starts { display: flex; flex-wrap: wrap; gap: 12px; margin: 18px max(0px, var(--corner) - var(--edge)) 0 0; }
+.rules { max-width: min(19em, 28vw); font-size: clamp(17px, calc(11px + .6vw + .3vh), 22px); text-wrap: pretty; }
+.start { min-height: 52px; padding: 12px 24px; background: #fff; color: #241331; font-weight: 650; clip-path: polygon(1% 8%, 98% 0, 100% 92%, 2% 100%); }
+.start.quiet { background: #241331; color: #fff; font-weight: 400; }
+.cover.gone { opacity: 0; transition: opacity .35s; }
+
+.pick { position: absolute; translate: -50% -50%; width: max-content; min-width: min-content; max-width: 16vw; min-height: 44px; padding: 8px 14px; line-height: 1.2; text-wrap: balance; background: #fff; color: #241331; clip-path: polygon(2% 10%, 97% 0, 100% 90%, 0 100%); }
+.pick:hover { background: #241331; color: #fff; }
+.lying { position: absolute; left: 50%; top: 50%; translate: -50% -50%; min-width: 56px; min-height: 56px; }
+
+.print { margin: auto; width: min(640px, calc(100vw - 32px)); max-height: min(720px, calc(100dvh - 48px)); padding: 30px 32px 34px; border: 0; background: #fff; color: #241331; overflow: auto; overscroll-behavior: contain; pointer-events: auto; font-size: 17px; }
+.print::backdrop { background: #241331b8; }
+.print h3 { font: 900 27px/1.1 var(--wide); padding-right: 90px; }
+.print h3 small { display: block; margin-bottom: 6px; font: italic 400 17px/1.3 Poltawski, Georgia, serif; }
+.print dl { margin-top: 18px; }
+.print dt { margin-top: 18px; }
+.print dt b::first-letter { text-transform: uppercase; }
+.print dt b { display: inline-block; padding: 1px 9px 2px; margin-right: 6px; font-weight: 650; font-size: 15px; background: #cfe7f5; }
+.print dt.estimated b { background: #ffd166; }
+.print dt.told b { background: #bfe8d3; }
+.print dt.opinion b { background: #ffb6cf; }
+.print dd { margin: 5px 0 0; padding: 4px 8px 6px 0; }
+.print button { min-height: 44px; padding: 8px 16px; background: #241331; color: #fff; clip-path: polygon(3% 8%, 97% 0, 100% 92%, 0 100%); }
+.print .close { position: absolute; top: 18px; right: 20px; }
+.print .share { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-top: 26px; font-style: italic; }
+.print .share:has([hidden]) { display: none; }
+.print .copy { opacity: 1; transform: none; margin-top: 16px; font-size: 17px; }
+
+/* Every word without the paper, for a browser that cannot draw. */
+html.plain, .plain body { height: auto; overflow: visible; }
+.plain canvas { display: none; }
+.plain #show { position: static; pointer-events: auto; }
+.plain header, .plain-layer article, .plain-layer h2 { padding: 0 max(20px, 50vw - 330px); }
+.plain header { padding-block: 64px; }
+.plain header p { margin-top: 1em; }
+.plain h1, .plain h2, .plain h3 { font: 900 clamp(26px, 6vw, 44px)/1.05 var(--wide); text-wrap: balance; overflow-wrap: break-word; }
+.plain h1 { font-size: clamp(44px, 11vw, 88px); }
+.plain-layer { padding-block: 56px 72px; color: var(--ink); }
+.plain-layer h2 { font: italic 400 18px/1.4 Poltawski, Georgia, serif; }
+.plain-layer article { padding-block: 30px; color: var(--ink); }
+.plain-layer article > p, .plain-layer dl, .plain details { margin-top: 1em; }
+.plain-layer dt { margin-top: 1em; font-weight: 650; }
+.plain-layer dd { margin: 0; }
+.plain summary { min-height: 44px; padding-block: 10px; cursor: pointer; font-style: italic; }
+/* Taller than wide, or nearly. The class comes from the script, so that the words and the pictures always agree. */
+:where(.tall) .words, :where(.tall) .at-top .words, :where(.tall) .at-bottom .words, :where(.tall) .at-centre .words { max-width: none; width: 100%; }
+:where(.tall) .beat { inset: calc(var(--edge) + 52px) var(--edge) calc(max(var(--edge), env(safe-area-inset-bottom)) + 72px); justify-content: flex-start; text-align: start; }
+:where(.tall) .beat .words { align-self: flex-end; }
+:where(.tall) .at-high-left .words, :where(.tall) .at-high-right .words, :where(.tall) .at-top .words, :where(.tall) .tall-top .words { align-self: flex-start; }
+:where(.tall) .tall-bottom .words { align-self: flex-end; }
+:where(.tall) .at-centre .words, :where(.tall) .tall-centre .words { align-self: center; }
+:where(.tall) .beat .copy { margin-inline: 0; }
+:where(.tall) .xl, :where(.tall) .cut.tall-xl { font-size: calc(var(--fit) * clamp(50px, min(19vw, 14.4vh), 150px)); }
+:where(.tall) .l, :where(.tall) .cut.tall-l { font-size: calc(var(--fit) * clamp(38px, min(12.4vw, 9.4vh), 104px)); }
+:where(.tall) .m, :where(.tall) .cut.tall-m { font-size: calc(var(--fit) * clamp(30px, min(9vw, 6.8vh), 76px)); }
+:where(.tall) .s, :where(.tall) .cut.tall-s { font-size: calc(var(--fit) * clamp(23px, min(6.4vw, 4.8vh), 46px)); }
+:where(.tall) .rules { max-width: 30em; }
+/* Below the scissors, where it may be as wide as the paper. */
+:where(.tall) .prompt:not(.low) { left: auto; right: var(--edge); max-width: min(24em, calc(100vw - 2 * var(--edge))); }
+/* The rules are known by now, and there is a third button to fit in. */
+:where(.tall) .again .rules { display: none; }
+:where(.tall) .pick { max-width: 28vw; padding: 7px 11px; font-size: 15px; }
+:where(.tall) .start { flex: 1 1 140px; padding: 12px 10px; }
+/* A phone that has lost some height to the app around it. The picture gets the room, not the headline. */
+@media (max-height: 720px) {
+  :where(.tall) .xl, :where(.tall) .cut.tall-xl { font-size: calc(var(--fit) * clamp(46px, 10vh, 72px)); }
+  :where(.tall) .l, :where(.tall) .cut.tall-l { font-size: calc(var(--fit) * clamp(34px, 6.1vh, 46px)); }
+  :where(.tall) .m, :where(.tall) .cut.tall-m { font-size: calc(var(--fit) * clamp(27px, 4.6vh, 34px)); }
+  :where(.tall) .s, :where(.tall) .cut.tall-s { font-size: calc(var(--fit) * clamp(21px, 3.5vh, 25px)); }
+  :where(.tall) .replies { gap: 7px; }
+  :where(.tall) .reply { padding: 8px 16px 9px; }
+  :where(.tall) .reply q { font-size: 17px; }
+  :where(.tall) .reply textarea { height: var(--row); margin-top: 4px; }
+  :where(.tall) .replies .start { min-height: 44px; padding-block: 8px; }
+}
+@media (max-height: 520px) {
+  :where(:root:not(.tall)) .rules { max-width: 34vw; font-size: 15px; line-height: 1.38; }
+  :where(:root:not(.tall)) .at-top .copy { max-width: 50vw; }
+  :where(:root:not(.tall)) .replies { gap: 5px; }
+  :where(:root:not(.tall)) .reply { padding: 6px 16px 8px; }
+  :where(:root:not(.tall)) .reply textarea { height: 31px; margin-top: 2px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .copy, .proof { transform: none; transition: opacity .3s; }
+  .here .copy, .here .proof { transition-delay: 0s; }
+}
+.broken { padding: 40px max(20px, 50vw - 330px); font: 16px/1.5 ui-monospace, Menlo, monospace; white-space: pre-wrap; pointer-events: auto; }
