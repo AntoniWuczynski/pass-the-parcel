@@ -96,7 +96,7 @@ A chapter only says where the words go and how large the headline may be (`Setti
 
 ```
 node tools/build.ts                                      0.1 s, always before a picture
-npx tsc --noEmit && npx tsc -p tools
+pnpm check                                               types of the page and the tools
 uv run --frozen ruff check && uv run --frozen mypy . && uv run --frozen basedpyright && uv run --frozen pytest
 node tools/shot.ts --kind=heap '#layer-1' '#layer-1-2'   src/kinds/heap/example.json, pages 1 and 2
 node tools/shot.ts --kind=heap/most --size=390x844 --dpr=2 --touch '#layer-1'

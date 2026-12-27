@@ -27,6 +27,8 @@ Every number says how it is known: counted, estimated, told by you, or an opinio
 
 ## Work on it
 
+You need Node 24, [pnpm](https://pnpm.io) and [uv](https://docs.astral.sh/uv/).
+
 ```
 pnpm install && uv sync
 node tools/build.ts                              writes dist/pass-the-parcel and dist/pass-the-parcel.skill
@@ -37,6 +39,6 @@ node tools/tour.ts                               every page of the example, in s
 node tools/things.ts                             the library of things, in shots/things/
 ```
 
-[DESIGN.md](DESIGN.md) says how the page is made and what a new kind of chapter has to do. The tools that take pictures expect macOS and the browsers that Playwright keeps in its cache.
+The last three need a browser. `pnpm exec playwright-core install chromium` fetches one, and `BROWSER_PATH=/path/to/chromium` in front of the command uses one that you have. [DESIGN.md](DESIGN.md) says how the page is made and what a new kind of chapter has to do.
 
 Not affiliated with Anthropic or Spotify. The typefaces are cut from [Archivo](https://github.com/Omnibus-Type/Archivo) and [Połtawski Nowy](https://github.com/kosmynkab/Poltawski-Nowy), both under the SIL Open Font License. The way the edges of the paper are worked out comes from [tiny-sdf](https://github.com/mapbox/tiny-sdf) by Mapbox, and [zod](https://github.com/colinhacks/zod) checks what goes into the page. The coastlines are by [Natural Earth](https://www.naturalearthdata.com), in the public domain. The licences are in every page, at the top of its source.

@@ -2,7 +2,7 @@
   "name": "pass-the-parcel",
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@10.7.0",
+  "packageManager": "pnpm@10.34.7",
   "scripts": {
     "build": "node tools/build.ts",
     "check": "tsc --noEmit && tsc -p tools",

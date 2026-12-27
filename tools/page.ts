@@ -1,6 +1,5 @@
 import { spawnSync } from 'node:child_process';
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
-import { homedir } from 'node:os';
 import { basename, join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { type Page, chromium, webkit } from 'playwright-core';
@@ -24,7 +23,7 @@ const written = (kind: string, test: string): string => {
   const chapters = kind ? [kind, kind] : strings(base['layers']);
   const path = join(root, '.cache/pages', `${kind ? `${kind}-${test}` : 'juno'}.json`);
   mkdirSync(join(root, '.cache/pages'), { recursive: true });
-  writeFileSync(path, JSON.stringify({ ...base, counts: '../../examples/juno-counts.json', ...part(kind, `${test}.base.json`), layers: chapters.map((name) => part(name, `${test}.json`)) }));
+  writeFileSync(path, JSON.stringify({ ...base, counts: table(join(root, 'examples/juno-counts.json')), ...part(kind, `${test}.base.json`), layers: chapters.map((name) => part(name, `${test}.json`)) }));
   return path;
 };
 
@@ -50,10 +49,13 @@ const framed = (packedPage: string): string => {
 /** Opens a packed page from the disk, in a browser of the size asked for. */
 export const launch = async (packedPage = packed()): Promise<{ readonly page: Page; readonly open: (hash: string) => Promise<void>; readonly close: () => Promise<void> }> => {
   const file = pathToFileURL(has('framed') ? framed(packedPage) : packedPage).href;
-  const cache = join(homedir(), 'Library/Caches/ms-playwright');
-  const browser = has('webkit') ? await webkit.launch({ executablePath: join(cache, 'webkit-2336/pw_run.sh') }) : await chromium.launch({
-    executablePath: join(cache, 'chromium-1243/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing'),
-    args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist', '--autoplay-policy=no-user-gesture-required'],
+  // Without BROWSER_PATH it is the one that `playwright-core install` fetches.
+  const own = process.env['BROWSER_PATH'];
+  const which = own ? { executablePath: own } : {};
+  const browser = has('webkit') ? await webkit.launch(which) : await chromium.launch({
+    channel: 'chromium',
+    ...which,
+    args: [...(process.platform === 'darwin' ? ['--use-angle=metal'] : []), '--enable-gpu', '--ignore-gpu-blocklist', '--autoplay-policy=no-user-gesture-required'],
   });
   const page = await browser.newPage({
     viewport: { width, height },
