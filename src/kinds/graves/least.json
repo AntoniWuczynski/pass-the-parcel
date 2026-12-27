@@ -1,0 +1,10 @@
+{
+  "kind": "graves", "name": "Graves", "tag": "Quietly",
+  "graves": [{ "name": "Yoga" }, { "name": "The novel" }, { "name": "Getting up at five" }],
+  "pages": [
+    { "view": "graveyard", "title": "Gone" },
+    { "view": "brief", "title": "Quick", "name": "Yoga", "born": "Monday", "died": "Tuesday" },
+    { "view": "visit", "title": "Hello", "name": "The novel" },
+    { "view": "survivors", "title": "Alive", "things": [{ "name": "Soup", "thing": "loaf" }, { "name": "The choir", "thing": "piano" }] }
+  ]
+}

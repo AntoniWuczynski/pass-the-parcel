@@ -1,0 +1,32 @@
+{
+  "kind": "clock",
+  "name": "おやすみ前の一言",
+  "tag": "يحفظ هذا الطرد بعيدًا عن الوسائد والقطط",
+  "pages": [
+    {
+      "view": "roosters",
+      "title": "“nốt câu này rồi *ngủ*”",
+      "body": "Bạn nói vậy năm lần. Chạm vào con gà để nghe câu tiếp theo.",
+      "roosters": [
+        { "time": "20:15", "what": "“猫はなぜ冷蔵庫の上で寝るの”" },
+        { "time": "22:40", "what": "“هل تفهم القطط اللغة الفيتنامية”" },
+        { "time": "23:55", "what": "“почему кошка смотрит на стену”" },
+        { "time": "01:10", "what": "“mèo có biết mình là mèo không”" },
+        { "time": "02:25", "what": "“고양이는 왜 상자를 좋아할까”" }
+      ],
+      "proof": "counted",
+      "source": "Ví dụ."
+    },
+    {
+      "view": "strip",
+      "title": "Ba lần cùng một câu hỏi",
+      "body": "Lần nào cũng là con mèo.",
+      "panels": [{ "time": "19:30", "what": "“これで最後です”" }, { "time": "22:50", "what": "“هذا هو السؤال الأخير”" }, { "time": "02:20", "what": "“всё, теперь точно спать”" }],
+      "proof": "estimated",
+      "source": "Ví dụ."
+    },
+    { "view": "sun", "title": "Mặt trời mọc lúc 22 giờ", "body": "Mỗi tia là một giờ.", "proof": "counted", "source": "Ví dụ." },
+    { "view": "bed", "title": "Chỉ xem thôi", "time": "01:10", "film": ["loaf", "piano"], "body": "Con mèo thì ngủ rồi.", "proof": "told", "source": "Ví dụ." },
+    { "view": "awake", "title": "المصباح ما زال مضاءً", "time": "02:25", "label": "もう一つだけ、それから寝る", "body": "Máy tính thức cùng bạn.", "proof": "opinion", "source": "Ví dụ." }
+  ]
+}

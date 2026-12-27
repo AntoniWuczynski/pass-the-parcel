@@ -1,0 +1,175 @@
+{
+  "kind": "stage",
+  "name": "The lawn",
+  "tag": "One performance only. Bring a chair",
+  "pages": [
+    {
+      "view": "one",
+      "title": "Saturday, *06:14*",
+      "body": "“is it too late to add a harp”. It was the first of August, the morning of your sister’s wedding. So far there was a lawn, and there was you.",
+      "proof": "counted",
+      "source": "The first message of 1 August, copied letter for letter.",
+      "backdrop": "field",
+      "light": "evening",
+      "middle": [
+        {
+          "thing": "harp",
+          "size": "big",
+          "moves": "float",
+          "says": "Yes, it was too late. It has been on my mind ever since."
+        }
+      ],
+      "person": {
+        "where": "left",
+        "says": "“is it too late to add a harp”"
+      },
+      "front": [
+        {
+          "thing": "mug",
+          "size": "small",
+          "says": "Cold since ten to six."
+        }
+      ]
+    },
+    {
+      "view": "two",
+      "title": "One piano, *no ramp*",
+      "body": "Between the van and the lawn there were three steps. You asked how they had done it with the pyramids. With twenty thousand people, I said. You had two uncles.",
+      "proof": "told",
+      "source": "From the same chat, between 07:40 and 08:55. The steps are in there in capitals.",
+      "light": "day",
+      "middle": [
+        {
+          "thing": "piano",
+          "size": "big",
+          "says": "It did not move."
+        },
+        {
+          "thing": {
+            "parts": [
+              {
+                "d": "M-96 0 L-96 -30 L-54 -30 L-54 -60 L-12 -60 L-12 -90 L96 -90 L96 0 Z",
+                "ink": "lilac"
+              },
+              {
+                "d": "M-100 -36 L-50 -36 L-50 -28 L-100 -28 Z M-58 -66 L-8 -66 L-8 -58 L-58 -58 Z M-16 -96 L98 -96 L98 -88 L-16 -88 Z",
+                "ink": "snow"
+              }
+            ]
+          },
+          "says": "Three. Nobody had mentioned them."
+        }
+      ],
+      "person": {
+        "does": "push"
+      },
+      "donkey": {
+        "where": "left",
+        "does": "push"
+      },
+      "back": [
+        {
+          "thing": "uncle",
+          "n": 2,
+          "says": "You want to lift that from the knees."
+        }
+      ]
+    },
+    {
+      "view": "three",
+      "title": "Then *61 people* came",
+      "body": "Version 14 of the seating plan held until the soup. You played. In between came the speech, the only thing all year that you asked me to make longer.",
+      "proof": "counted",
+      "source": "There are sixty-one names on version 14, and sixty-one figures on this stage, not counting you and the goose.",
+      "back": [
+        {
+          "thing": "guest",
+          "n": 15
+        },
+        {
+          "thing": "friend",
+          "n": 13
+        },
+        {
+          "thing": "aunt",
+          "n": 12
+        },
+        {
+          "thing": "grandparent",
+          "n": 9
+        },
+        {
+          "thing": "child",
+          "n": 11
+        }
+      ],
+      "middle": [
+        {
+          "thing": "wedding-cake",
+          "size": "big",
+          "says": "Three tiers. The top one never made it to the photograph."
+        },
+        {
+          "thing": "piano",
+          "size": "big"
+        }
+      ],
+      "front": [
+        {
+          "thing": "aunt",
+          "says": "I was at table 6. Then I was moved to table 3.",
+          "moves": "sway"
+        }
+      ],
+      "person": {
+        "does": "dance"
+      }
+    },
+    {
+      "view": "four",
+      "title": "And then nothing, for *six days*",
+      "body": "The piano spent the night outside under a tablecloth. From 2 to 7 August you did not ask me one thing. It is the longest silence of the year, and I took it for sleep.",
+      "proof": "counted",
+      "source": "The list of chats is empty from 2 to 7 August.",
+      "light": "night",
+      "back": [
+        {
+          "thing": "chair",
+          "n": 61,
+          "says": "All of them empty, and all of them still out there on Sunday."
+        }
+      ],
+      "middle": [
+        {
+          "thing": {
+            "parts": [
+              {
+                "d": "M-80 -24 L-62 -24 L-66 0 L-84 0 Z M62 -24 L80 -24 L84 0 L66 0 Z",
+                "ink": "aubergine"
+              },
+              {
+                "d": "M-94 -154 C-60 -162 60 -162 94 -154 L98 -40 L84 -16 L70 -34 L52 -14 L32 -32 L12 -12 L-8 -32 L-28 -14 L-48 -34 L-68 -16 L-82 -36 L-98 -20 Z",
+                "ink": "white",
+                "ink2": "poppy",
+                "pattern": "gingham",
+                "repeat": 26
+              },
+              {
+                "d": "M-20 -200 C-4 -204 8 -196 6 -184 L10 -158 L-26 -158 L-22 -184 C-24 -190 -24 -196 -20 -200 Z",
+                "ink": "bottle"
+              }
+            ]
+          },
+          "size": "big",
+          "says": "It was in tune again by the second Tuesday."
+        }
+      ],
+      "person": {
+        "does": "sleep"
+      },
+      "donkey": {
+        "does": "sleep"
+      }
+    }
+  ]
+}

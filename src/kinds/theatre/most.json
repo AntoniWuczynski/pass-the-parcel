@@ -1,0 +1,43 @@
+{
+  "kind": "theatre",
+  "name": "Before Friday, once more..",
+  "tag": "It was asked for by Friday, and here it is, wrapped, with a bow, on a Friday. Which Friday",
+  "phrase": "but can you do it before Friday?",
+  "n": 999999,
+  "pages": [
+    {
+      "view": "belt",
+      "title": "Somebody wanted all of this by Friday, and said so every day",
+      "body": "This is what the longest paragraph looks like on a page that already has the longest headline there may be. Somebody will write one like it sooner or later, and then it has to fit on a telephone as well as on a wall. The donkey does not mind. It has all week.",
+      "proof": "counted",
+      "source": "Every message with those seven words in it, in that order, whatever came before them and whatever came after."
+    },
+    {
+      "view": "faster",
+      "title": "Thursdays were the worst, and Wednesdays were nearly as bad.",
+      "body": "This is what the longest paragraph looks like on a page that already has the longest headline there may be. Somebody will write one like it sooner or later, and then it has to fit on a telephone as well as on a wall. The donkey does not mind. It has all week.",
+      "proof": "estimated",
+      "source": "Counted on the fingers of both hands, several times over, and rounded down."
+    },
+    {
+      "view": "dark",
+      "title": "Then nobody said anything at all for one whole long weekend.",
+      "body": "This is what the longest paragraph looks like on a page that already has the longest headline there may be. Somebody will write one like it sooner or later, and then it has to fit on a telephone as well as on a wall. The donkey does not mind. It has all week.",
+      "proof": "told",
+      "source": "As told by the person who was there and slept through it."
+    },
+    {
+      "view": "asked",
+      "title": "“is anybody still working on it, or have you all gone home?”",
+      "body": "This is what the longest paragraph looks like on a page that already has the longest headline there may be. Somebody will write one like it sooner or later, and then it has to fit on a telephone as well as on a wall. The donkey does not mind. It has all week.",
+      "proof": "opinion",
+      "source": "Nobody has to agree."
+    },
+    {
+      "view": "yourturn",
+      "title": "Somebody has to say it now, or we shall all be here for ever",
+      "body": "This is what the longest paragraph looks like on a page that already has the longest headline there may be. Somebody will write one like it sooner or later, and then it has to fit on a telephone as well as on a wall. The donkey does not mind. It has all week.",
+      "hint": "Touch the sign, or type every word of it, whichever you like"
+    }
+  ]
+}

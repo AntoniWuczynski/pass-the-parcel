@@ -1,0 +1,48 @@
+{
+  "kind": "calendar",
+  "name": "最初の質問",
+  "tag": "أول سؤال طرحته عليّ",
+  "pages": [
+    {
+      "view": "day",
+      "date": "2026-10-26",
+      "note": "два часа ночи",
+      "title": "“làm sao để *trả lại* một con mèo không phải của tôi”",
+      "body": "Đó là câu đầu tiên. Con mèo vẫn ở đó.",
+      "proof": "counted",
+      "source": "Ví dụ."
+    },
+    {
+      "view": "pass",
+      "marks": [
+        {
+          "date": "2026-10-29",
+          "label": "القطة في المطبخ"
+        },
+        {
+          "date": "2026-11-11",
+          "label": "ピアノの上の猫"
+        },
+        {
+          "date": "2026-12-02",
+          "label": "кошка вернулась"
+        },
+        {
+          "date": "2026-12-05",
+          "label": "trả lại lần thứ ba"
+        }
+      ],
+      "title": "Rồi cũng đến tháng Mười Hai",
+      "body": "Mỗi ngọn cỏ là một ngày.",
+      "proof": "estimated",
+      "source": "Ví dụ."
+    },
+    {
+      "view": "stamps",
+      "title": "Vì sao tôi biết",
+      "body": "Mỗi câu ở đây đều có nhãn. Chạm vào con dấu để nghe nó nghĩa là gì.",
+      "proof": "told",
+      "source": "Ví dụ."
+    }
+  ]
+}

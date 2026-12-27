@@ -1,0 +1,26 @@
+{
+  "kind": "critic",
+  "name": "The jury",
+  "tag": "Marked",
+  "pages": [
+    {
+      "view": "face",
+      "title": "The driving test"
+    },
+    {
+      "view": "wall",
+      "n": 6,
+      "broken": 5,
+      "title": "Five of six"
+    },
+    {
+      "view": "guess",
+      "title": "Pick a number"
+    },
+    {
+      "view": "mark",
+      "mark": "B",
+      "title": "Passed"
+    }
+  ]
+}

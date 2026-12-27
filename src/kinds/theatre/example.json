@@ -1,0 +1,42 @@
+{
+  "kind": "theatre",
+  "name": "Make it shorter",
+  "tag": "Say when",
+  "phrase": "make it shorter",
+  "n": 96,
+  "pages": [
+    {
+      "view": "belt",
+      "title": "“make it shorter”",
+      "body": "Ninety-six times. You said it about emails, about the wedding menu and about a jingle that lasted four seconds.",
+      "proof": "counted",
+      "source": "Every message with those three words in it, in that order, in all 412 chats."
+    },
+    {
+      "view": "faster",
+      "title": "212 words, then two",
+      "body": "An apology to a client in Clifton took seven goes. The last one read “Sorry. Tuesday?” in full. Tuesday was fine.",
+      "proof": "counted",
+      "source": "One chat in June. The versions had 212, 150, 104, 61, 30, 14, 6 and 2 words."
+    },
+    {
+      "view": "dark",
+      "title": "“make it longer”",
+      "body": "Once, about the speech for the wedding. Nobody in here knew which lever that was.",
+      "proof": "counted",
+      "source": "The word “longer” in all 412 chats. The other times it was about piano strings."
+    },
+    {
+      "view": "asked",
+      "title": "“are you still there”",
+      "body": "Eleven seconds later. I was looking for the lever.",
+      "proof": "counted",
+      "source": "The next message in the same chat, on a Thursday in July."
+    },
+    {
+      "view": "yourturn",
+      "title": "You know the words",
+      "body": "The donkey has heard them ninety-six times and does not move for anything else."
+    }
+  ]
+}

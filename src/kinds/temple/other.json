@@ -1,0 +1,66 @@
+{
+  "kind": "temple",
+  "name": "حساب آخر السنة",
+  "tag": "お釣りは入っていません",
+  "pages": [
+    {
+      "view": "eater",
+      "title": "من أكل *كل النقود*؟",
+      "body": "القهوة، على ما أظن.",
+      "proof": "estimated",
+      "source": "تخمين.",
+      "jar": "コーヒー代、全部",
+      "n": 48
+    },
+    {
+      "view": "columns",
+      "title": "Сколько это *стоило*",
+      "body": "Дороже всего обошлась кошка.",
+      "proof": "told",
+      "source": "Пример.",
+      "columns": [
+        {
+          "label": "الإيجار",
+          "n": 3200,
+          "say": "٣٬٢٠٠ د.م."
+        },
+        {
+          "label": "Кошка и её врач",
+          "n": 4100,
+          "say": "4 100 ₽"
+        },
+        {
+          "label": "電車とバス",
+          "n": 2600,
+          "say": "2,600円"
+        },
+        {
+          "label": "Bánh mì ngày mưa",
+          "n": 1900,
+          "say": "1.900 ₫"
+        }
+      ]
+    },
+    {
+      "view": "bell",
+      "title": "百六十九日、*返事なし*",
+      "body": "ベルは鳴らしました。三回です。",
+      "proof": "counted",
+      "source": "数えました。",
+      "from": "2026-07-04",
+      "label": "Окно № 4, вход со двора"
+    },
+    {
+      "view": "stairs",
+      "title": "Về nhì *từ dưới lên*",
+      "body": "Có hai mươi người thi, và một chiếc bánh.",
+      "proof": "told",
+      "source": "Ví dụ.",
+      "n": 19,
+      "of": 20,
+      "count": "down",
+      "thing": "loaf",
+      "label": "Bánh mì hơi cháy"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "kind": "heap",
+  "name": "Everything, all in a heap",
+  "tag": "Forty-one thousand two hundred messages, tipped out on the floor and never tidied away aga",
+  "paper": "Strips of paper.",
+  "groups": [
+    {
+      "name": "Rechtsschutzversicherungen!!",
+      "n": 12000
+    },
+    {
+      "name": "the renovation of the bath",
+      "n": 9000
+    },
+    {
+      "name": "homework, not mine",
+      "n": 7000
+    },
+    {
+      "name": "spreadsheets",
+      "n": 5200,
+      "ink": "cornflower"
+    },
+    {
+      "name": "the dog and the vet",
+      "n": 3000
+    },
+    {
+      "name": "trains",
+      "n": 2000
+    },
+    {
+      "name": "poetry",
+      "n": 1500
+    },
+    {
+      "name": "tax",
+      "n": 1000
+    },
+    {
+      "name": "a boat, briefly",
+      "n": 500
+    }
+  ],
+  "notes": [
+    "a note as long as a note may be, which is one hundred and ten characters, and this one is very nearly there",
+    "two"
+  ],
+  "pages": [
+    {
+      "view": "pile",
+      "title": "Forty-one thousand two hundred messages, tipped out on the floor and never tidied away again by anybody at all",
+      "body": "This is what a very long paragraph looks like on the page that already has a very long headline. It goes on for a while, because somebody will write one like this sooner or later, and then it has to fit on a telephone as well as on a wall. There are three hundred and eighty more characters to go before the limit, so here is some more. The scraps are cut smaller when there are many of them, and one scrap stands for several messages when there are thousands. Nobody has to know how. They only have to be told, once, in small letters, that one scrap is worth eleven, and then they can get on with pushing the heap about, which is what it is for. That is all there is to say about it, and still there",
+      "proof": "estimated",
+      "source": "A guess."
+    },
+    {
+      "view": "shape",
+      "title": "A piano, in the end",
+      "thing": "piano",
+      "only": [
+        "trains",
+        "tax",
+        "poetry"
+      ],
+      "proof": "opinion"
+    },
+    {
+      "view": "versus",
+      "title": "Said",
+      "sides": [
+        {
+          "label": "could you please possibly",
+          "n": 12840
+        },
+        {
+          "label": "thanks",
+          "n": 7
+        }
+      ],
+      "proof": "counted",
+      "source": "Counted."
+    }
+  ]
+}

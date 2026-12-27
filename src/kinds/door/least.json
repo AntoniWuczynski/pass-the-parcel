@@ -1,0 +1,9 @@
+{
+  "kind": "door", "name": "Door", "tag": "Let me in",
+  "pages": [
+    { "view": "locked", "title": "No" },
+    { "view": "ajar", "title": "Perhaps" },
+    { "view": "party", "title": "Yes" },
+    { "view": "blackout", "title": "Oh" }
+  ]
+}

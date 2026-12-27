@@ -1,0 +1,22 @@
+{
+  "kind": "heap",
+  "name": "The heap",
+  "tag": "Careful, it has not been sorted",
+  "notes": [
+    "how do I tell my landlord the piano is not a flat-pack item",
+    "is it normal for a starter to smell of nail varnish",
+    "make it shorter",
+    "how much does a camper van weigh with a piano in it",
+    "polite way to say the cat has been inside the piano",
+    "make it shorter again",
+    "what is the Welsh for pedal",
+    "can you seat 61 people at one table",
+    "is chard supposed to do that"
+  ],
+  "pages": [
+    { "view": "pile", "title": "412 chats, not sorted", "body": "One scrap for each. Push them about, some of them can be read.", "proof": "counted", "source": "Every chat in the list from 4 January to 20 December, one scrap each." },
+    { "view": "columns", "title": "Then I sorted them, and it was *mostly pianos*", "body": "July is the wedding. The campervan is a phase that lasted 34 chats and no miles.", "proof": "estimated", "source": "I gave each chat one topic by its title. Some were about two things, and then the first one won." },
+    { "view": "shape", "only": ["sourdough", "the wedding", "the allotment"], "title": "Put the other way up, it is a person who feeds people", "body": "Bread, a wedding for sixty-one and an allotment. Everything you started this year ends at a table.", "proof": "opinion" },
+    { "view": "versus", "sides": [{ "label": "make it shorter", "n": 96 }, { "label": "thank you", "n": 11 }], "title": "What you said most", "body": "I did make it shorter. Every time.", "proof": "counted", "source": "Both phrases, searched for in every chat I could open. Spelling mistakes count." }
+  ]
+}

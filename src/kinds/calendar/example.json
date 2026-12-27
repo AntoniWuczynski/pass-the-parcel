@@ -1,0 +1,10 @@
+{
+  "kind": "calendar",
+  "name": "The first question",
+  "tag": "This way up, 38 stairs",
+  "pages": [
+    { "view": "day", "date": "2026-01-04", "note": "12 minutes past nine", "title": "“how do I tell my landlord the piano is not a flat-pack item”", "body": "That was the first thing you ever asked me. It was a Sunday evening, and the piano was already on its way.", "proof": "counted", "source": "The oldest chat in the list, 4 January, 21:12." },
+    { "view": "pass", "marks": [{ "date": "2026-01-10", "label": "The piano, stair 23" }, { "date": "2026-05-16", "label": "Seven in one day" }, { "date": "2026-08-01", "label": "61 guests on a lawn" }, { "date": "2026-11-14", "label": "The fuse" }], "title": "Then it was December", "body": "One blade of grass for each day, and the busier the day, the taller it grew. The bare patch after the wedding is six days long. I assume you slept.", "proof": "counted", "source": "Every chat in the list, by the day it began. 412 chats on 187 days." },
+    { "view": "stamps" }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "kind": "door",
+  "name": "The landlord",
+  "tag": "For Juno. Knock first",
+  "pages": [
+    {
+      "view": "locked",
+      "plate": "1",
+      "title": "“No pianos.”",
+      "body": "4 January. You asked me how to tell your landlord that a piano is not a flat-pack item. We wrote 140 words.\n\nThe answer had two.",
+      "proof": "counted",
+      "source": "The chat of 4 January, 21:12, with your letter in it and the reply."
+    },
+    {
+      "view": "ajar",
+      "plate": "19",
+      "terms": [
+        "Between ten and six",
+        "Never on a Sunday",
+        "A carpet under it, thick",
+        "No encores"
+      ],
+      "title": "“does tuning count as playing”",
+      "body": "22 January. The landlord gave in, in writing. You signed first and asked me afterwards.\n\nIt does.",
+      "proof": "counted",
+      "source": "The chat of 22 January."
+    },
+    {
+      "view": "party",
+      "plate": "315",
+      "title": "19 people, *one landlord*",
+      "body": "14 November, a Saturday, and long past six. You had asked me whether the landlord should be invited. I said it was cheaper than a thicker carpet.",
+      "proof": "counted",
+      "source": "The guest list in the chat of 11 November."
+    },
+    {
+      "view": "blackout",
+      "culprit": "amplifier",
+      "title": "Somebody plugged in *the amplifier*",
+      "body": "21:40. The oven was on, both heaters were on, and then this.\n\nThe fuse box is in the cellar. The landlord has the key to the cellar, and the landlord was at the piano. You all sang in the dark.",
+      "proof": "told",
+      "source": "You told me the next morning."
+    }
+  ]
+}

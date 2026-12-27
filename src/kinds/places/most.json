@@ -1,0 +1,131 @@
+{
+  "kind": "places",
+  "name": "Everywhere at once, twice",
+  "tag": "Eight towns, nineteen trains, two boats, one umbrella and a map that will never be folded",
+  "paper": "Airmail paper, with a stripe for each of the journeys, and it is wider wherever the journey was longer.",
+  "pages": [
+    {
+      "view": "route",
+      "title": "Eight towns, nineteen trains, two boats and one umbrella that is still on the ferry to somewhere else entirely",
+      "body": "This is what a very long paragraph looks like on a page that already has a very long headline. It goes on for a while, because somebody will write one like this one day, and then it has to fit on a telephone as well as on a wall. There are many more characters to go before the limit, so here is some more about the trip. The train was late, the boat was early, the hotel had two lifts and neither of them stopped at the floor with the room. On the third day it rained, on the fourth day it rained as well, and on the fifth day somebody found a museum of umbrellas that was closed for the summer. Nobody minded. They had brought a book each, and they read them both, and then they swapped.",
+      "proof": "estimated",
+      "source": "A guess.",
+      "stops": [
+        {
+          "name": "Wrocław-Krzyżanowice W",
+          "lat": 51.17,
+          "lon": 17.05,
+          "when": "Wednesday to Wednesday W",
+          "note": "A note on a stop may be ninety characters long, and this one is, so it has to be held up O"
+        },
+        {
+          "name": "Mönchengladbach-Mitte",
+          "lat": 51.19,
+          "lon": 6.44,
+          "when": "Wednesday to Wednesday W",
+          "note": "A note on a stop may be ninety characters long, and this one is, so it has to be held up O"
+        },
+        {
+          "name": "Welwyn Garden City WWW",
+          "lat": 51.8,
+          "lon": -0.2,
+          "when": "Wednesday to Wednesday W",
+          "note": "A note on a stop may be ninety characters long, and this one is, so it has to be held up O"
+        },
+        {
+          "name": "Santiago de Compostela",
+          "lat": 42.88,
+          "lon": -8.54,
+          "when": "Wednesday to Wednesday W",
+          "note": "A note on a stop may be ninety characters long, and this one is, so it has to be held up O"
+        },
+        {
+          "name": "San Cristóbal de La L.",
+          "lat": 28.49,
+          "lon": -16.32,
+          "when": "Wednesday to Wednesday W",
+          "note": "A note on a stop may be ninety characters long, and this one is, so it has to be held up O"
+        },
+        {
+          "name": "Wagga Wagga, New South",
+          "lat": -35.12,
+          "lon": 147.37,
+          "when": "Wednesday to Wednesday W",
+          "note": "A note on a stop may be ninety characters long, and this one is, so it has to be held up O"
+        },
+        {
+          "name": "Marrakech, the old one",
+          "lat": 31.63,
+          "lon": -7.99,
+          "when": "Wednesday to Wednesday W",
+          "note": "A note on a stop may be ninety characters long, and this one is, so it has to be held up O"
+        },
+        {
+          "name": "Wrocław-Krzyżanowice W",
+          "lat": 51.17,
+          "lon": 17.05,
+          "when": "Wednesday to Wednesday W",
+          "note": "A note on a stop may be ninety characters long, and this one is, so it has to be held up O"
+        }
+      ]
+    },
+    {
+      "view": "island",
+      "title": "Sixty days, in which nobody asked for anything",
+      "body": "There were sixty of them, and somebody put an umbrella in the glass for every one.",
+      "proof": "counted",
+      "source": "Counted.",
+      "n": 60,
+      "sign": "WWWW MMMM WWWW M",
+      "things": [
+        "piano",
+        "loaf",
+        {
+          "parts": [
+            {
+              "ink": "beetroot",
+              "d": "M-96 -31 C-100 -43 -92 -53 -80 -54 L-6 -57 L-4 -29 L-78 -19 C-88 -18 -93 -22 -96 -31 Z"
+            },
+            {
+              "ink": "marigold",
+              "d": "M-10 -59 L10 -57 L12 -31 L-8 -27 Z"
+            },
+            {
+              "ink": "lilac",
+              "d": "M8 -52 L74 -57 L76 -41 L10 -36 Z"
+            },
+            {
+              "ink": "lilac",
+              "d": "M58 -69 L90 -71 L94 -21 L88 -3 L68 -2 L61 -20 Z"
+            },
+            {
+              "ink": "aubergine",
+              "d": "M66 -13 L89 -14 L86 -1 L69 0 Z"
+            }
+          ]
+        },
+        "piano"
+      ]
+    },
+    {
+      "view": "border",
+      "title": "Eight towns, nineteen trains, two boats and one umbrella that is still on the ferry to somewhere else entirely",
+      "body": "This is what a very long paragraph looks like on a page that already has a very long headline. It goes on for a while, because somebody will write one like this one day, and then it has to fit on a telephone as well as on a wall. There are many more characters to go before the limit, so here is some more about the trip. The train was late, the boat was early, the hotel had two lifts and neither of them stopped at the floor with the room. On the third day it rained, on the fourth day it rained as well, and on the fifth day somebody found a museum of umbrellas that was closed for the summer. Nobody minded. They had brought a book each, and they read them both, and then they swapped.",
+      "proof": "told",
+      "source": "Told.",
+      "asks": "Would you mind opening the smaller one of these two parcels?",
+      "answer": "I would, because that is where we keep the other umbrellas.",
+      "thing": "piano"
+    },
+    {
+      "view": "postcard",
+      "title": "The last one of the year, from the ferry",
+      "body": "It arrived after they did.",
+      "proof": "opinion",
+      "text": "Dear everybody at home, the food is good, the beds are hard, and the sea is exactly where they said it would be. None of us has been in it. We will write soon.",
+      "to": "Everyone at 37, Wagga Wagga W",
+      "when": "Wednesday 23 September W",
+      "stamp": "loaf"
+    }
+  ]
+}

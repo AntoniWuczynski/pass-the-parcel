@@ -1,0 +1,19 @@
+{
+  "kind": "calendar",
+  "name": "The beginning",
+  "tag": "Four days in all",
+  "pages": [
+    {
+      "view": "day",
+      "date": "2026-12-17",
+      "title": "It began with soup"
+    },
+    {
+      "view": "pass",
+      "title": "Then it was Sunday"
+    },
+    {
+      "view": "stamps"
+    }
+  ]
+}

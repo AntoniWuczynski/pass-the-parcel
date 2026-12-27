@@ -1,0 +1,65 @@
+{
+  "kind": "tissue",
+  "name": "Eight sheets of tissue pap",
+  "tag": "Eight sheets of the thinnest paper there is, folded once each way, and none of them says m",
+  "paper": "White tissue paper with squares of colour.",
+  "picture": "outside",
+  "sheets": [
+    {
+      "name": "Rechtsschutzbriefe",
+      "when": "September to March",
+      "line": "A line that is as long as a line on a sheet may ever be, 60."
+    },
+    {
+      "name": "the whole bathroom",
+      "when": "from 1 to 30 April",
+      "line": "Forty-one messages about a tap, and then it was not the tap."
+    },
+    {
+      "name": "my mother’s garden",
+      "when": "Wednesdays and Sun",
+      "line": "A line that is as long as a line on a sheet may ever be, 60."
+    },
+    {
+      "name": "spreadsheets again",
+      "when": "a day in September",
+      "line": "Forty-one messages about a tap, and then it was not the tap."
+    },
+    {
+      "name": "the dog and a vet.",
+      "when": "December, at night",
+      "line": "A line that is as long as a line on a sheet may ever be, 60."
+    },
+    {
+      "name": "Wednesday swimming",
+      "when": "every other winter",
+      "line": "Forty-one messages about a tap, and then it was not the tap."
+    },
+    {
+      "name": "poetry, but in Pol",
+      "when": "2 June, 20:10 only",
+      "line": "A line that is as long as a line on a sheet may ever be, 60."
+    },
+    {
+      "name": "a boat, for a week",
+      "when": "November, December",
+      "line": "Forty-one messages about a tap, and then it was not the tap."
+    }
+  ],
+  "pages": [
+    {
+      "view": "apart",
+      "title": "Eight things that took a whole year between them, and not one of them ever *mentioned* any of the others to me",
+      "body": "Two hundred and eighty characters are all there is for the words, because the sheets need the room. Eight of them lie about here, and every one has a name as long as a name may be, a time as long as a time may be and a line of sixty characters. Whoever holds one up can read it al",
+      "proof": "counted",
+      "source": "Counted by hand in every conversation that could still be opened, and a few that could not. Counted by hand in every conversation that could still be opened, and a few that could not. Counted by hand in every conversation that could still be opened, and a few that could not. Counted by hand in every conversation that could still be opened, and a few that could not. Counted by hand in every conversation that could still be opened, and a few that could not. Counted by hand in every conversation t"
+    },
+    {
+      "view": "together",
+      "title": "Eight things that took a whole year between them, and not one of them ever *let on* any of the others to me",
+      "body": "Two hundred and eighty characters are all there is for the words, because the picture needs the room.\n\nNobody has ever needed more than that to say that several things were one. The goose is on the lawn by now, and she has not said a word about it since the eighth sheet came down",
+      "proof": "estimated",
+      "source": "Counted by hand in every conversation that could still be opened, and a few that could not. Counted by hand in every conversation that could still be opened, and a few that could not. Counted by hand in every conversation that could still be opened, and a few that could not. Counted by hand in every conversation that could still be opened, and a few that could not. Counted by hand in every conversation that could still be opened, and a few that could not. Counted by hand in every conversation t"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "middle",
+  "name": "Last",
+  "tag": "Last one",
+  "pages": [
+    { "view": "box", "title": "A box" },
+    { "view": "grid", "n": 3, "title": "3" },
+    { "view": "gift", "title": "Yours" },
+    { "view": "replies", "title": "Two for you", "cards": ["Well?", "And then?"] },
+    { "view": "walk", "title": "Home" },
+    { "view": "credits" },
+    { "view": "encore" }
+  ]
+}

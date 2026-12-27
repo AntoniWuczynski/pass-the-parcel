@@ -1,0 +1,78 @@
+{
+  "kind": "temple",
+  "name": "What it cost in all, twice",
+  "tag": "Sixty pianos, one hundred stairs, six kinds of money, and nobody at the desk since January",
+  "paper": "Gold coins on dark green, heads and tails, one for each of the hundred steps, although nobody has ever been seen to pay anything on any of them, and the machine at the bottom of the stairs has not been taking coins since the spring before last, when somebody fed it a button.",
+  "pages": [
+    {
+      "view": "eater",
+      "title": "Sixty pianos, one hundred stairs, six kinds of money, and a bell that has been ringing since before the lifts",
+      "body": "This is what a very long paragraph looks like on a page that already has a very long headline. It goes on for a while, because somebody will write one like this one day, and then it has to fit on a telephone as well as on a wall. There were sixty pianos in the jar and all of them were eaten. There was a form for the pianos, a form for the stairs and a form for asking about the other two forms, and every one of them had to be signed in the presence of somebody who was at lunch. The bell was rung. The bell was rung again. In the end a hand came out of the door, holding a letter, and the letter said that the matter had been passed on to the office next door, which has no bell at all.",
+      "proof": "counted",
+      "source": "Counted by hand, twice, with a different result each time, and then a third time by somebody else. Counted by hand, twice, with a different result each time, and then a third time by somebody else. Counted by hand, twice, with a different result each time, and then a third time by somebody else. Counted by hand, twice, with a different result each time, and then a third time by somebody else. Counted by hand, twice, with a different result each time, and then a third time by somebody else.",
+      "jar": "Versicherungspianos",
+      "n": 60,
+      "thing": "piano"
+    },
+    {
+      "view": "columns",
+      "title": "Six kinds of money, and the one that nobody had expected",
+      "body": "They are all drawn to the same scale, which is why one of them can hardly be seen from here.",
+      "proof": "estimated",
+      "source": "Counted by hand, twice, with a different result each time, and then a third time by somebody else. Counted by hand, twice, with a different result each time, and then a third time by somebody else. Counted by hand, twice, with a different result each time, and then a third time by somebody else. Counted by hand, twice, with a different result each time, and then a third time by somebody else. Counted by hand, twice, with a different result each time, and then a third time by somebody else.",
+      "columns": [
+        {
+          "label": "Versicherungssumme",
+          "n": 1234567,
+          "say": "£1,234,567.8"
+        },
+        {
+          "label": "The Welsh teachers",
+          "n": 812345,
+          "say": "£812,345.67"
+        },
+        {
+          "label": "Bibliotheksgebühr",
+          "n": 1100000,
+          "say": "1 100 000 kr"
+        },
+        {
+          "label": "Things for the cat",
+          "n": 99999.99,
+          "say": "99,999.99 zł"
+        },
+        {
+          "label": "Unvorhergesehenes",
+          "n": 645678,
+          "say": "¥645,678,000"
+        },
+        {
+          "label": "Everything else WW",
+          "n": 0.0001,
+          "say": "0.00000001 g"
+        }
+      ]
+    },
+    {
+      "view": "bell",
+      "title": "Sixty pianos, one hundred stairs, six kinds of money, and a bell that has been ringing since before the lifts",
+      "body": "This is what a very long paragraph looks like on a page that already has a very long headline. It goes on for a while, because somebody will write one like this one day, and then it has to fit on a telephone as well as on a wall. There were sixty pianos in the jar and all of them were eaten. There was a form for the pianos, a form for the stairs and a form for asking about the other two forms, and every one of them had to be signed in the presence of somebody who was at lunch. The bell was rung. The bell was rung again. In the end a hand came out of the door, holding a letter, and the letter said that the matter had been passed on to the office next door, which has no bell at all.",
+      "proof": "told",
+      "source": "Counted by hand, twice, with a different result each time, and then a third time by somebody else. Counted by hand, twice, with a different result each time, and then a third time by somebody else. Counted by hand, twice, with a different result each time, and then a third time by somebody else. Counted by hand, twice, with a different result each time, and then a third time by somebody else. Counted by hand, twice, with a different result each time, and then a third time by somebody else.",
+      "from": "1997-09-23",
+      "to": "2026-09-23",
+      "label": "Versicherungssachbearbeitung 4"
+    },
+    {
+      "view": "stairs",
+      "title": "One step short of the top, with a hundred to go",
+      "body": "It was a good step, and there was a view.",
+      "proof": "opinion",
+      "n": 99,
+      "of": 100,
+      "count": "down",
+      "thing": "piano",
+      "label": "Versicherungsgesellschaf"
+    }
+  ]
+}

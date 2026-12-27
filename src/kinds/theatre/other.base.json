@@ -1,0 +1,27 @@
+{
+  "language": "ja",
+  "name": "さくら",
+  "cover": {
+    "to": "さくら、大阪",
+    "contents": "150件の会話",
+    "weight": "見た目より重い"
+  },
+  "counts": {
+    "unit": "会話",
+    "from": "2026-01-04",
+    "days": [
+      1,
+      2,
+      0,
+      4
+    ]
+  },
+  "ui": {
+    "theatreAgain": "もう一度言う",
+    "theatrePush": "押してみる",
+    "theatreLamp": "ちょうちんを振る",
+    "theatreTurn": "せりふはご存じのはず",
+    "theatreType": "看板をタップするか、入力してください。",
+    "theatreTap": "看板をタップ。"
+  }
+}

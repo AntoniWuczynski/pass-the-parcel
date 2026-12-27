@@ -1,0 +1,11 @@
+{
+  "kind": "door",
+  "name": "図書館の裏口",
+  "tag": "اطرق الباب أولاً",
+  "pages": [
+    { "view": "locked", "plate": "第一日", "locks": 5, "title": "「関係者以外立入禁止」", "body": "一月四日。鍵のかかった扉の前で、開け方ではなく、理由を聞かれました。", "proof": "counted", "source": "例です。" },
+    { "view": "ajar", "plate": "٣١٥", "terms": ["من العاشرة إلى السادسة", "静かにすること、とくに日曜日は", "Не раньше десяти утра и не громко", "Không được mang đàn vào thư viện", "靴を脱いで、傘は外に置いてください"], "title": "هل يُحسب الهمس كلاماً؟", "body": "الثاني والعشرون من يناير. وقّعت أولاً ثم سألتني.", "proof": "counted", "source": "مثال." },
+    { "view": "party", "plate": "№ 19Б", "title": "Девятнадцать человек", "body": "Четырнадцатое ноября, суббота, и давно уже не шесть часов.", "proof": "opinion" },
+    { "view": "blackout", "plate": "Ngày 9", "culprit": "piano", "title": "Ai đã cắm thêm một cái nữa", "body": "Chín giờ bốn mươi tối. Mọi người hát trong bóng tối.", "proof": "told", "source": "Ví dụ." }
+  ]
+}

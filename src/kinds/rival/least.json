@@ -1,0 +1,11 @@
+{
+  "kind": "rival",
+  "name": "The other one",
+  "tag": "Not from me",
+  "pages": [
+    {"view": "peek", "title": "Somebody else"},
+    {"view": "costume", "title": "That was not me"},
+    {"view": "marking", "title": "Marked"},
+    {"view": "desk", "title": "I am not bothered"}
+  ]
+}

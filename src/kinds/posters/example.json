@@ -1,0 +1,106 @@
+{
+  "kind": "posters",
+  "name": "The pictures",
+  "tag": "Admit one. It is mostly questions",
+  "pages": [
+    {
+      "view": "column",
+      "posters": [
+        {
+          "line": "polite way to say the cat has been inside the piano",
+          "when": "26 February, 09:12",
+          "thing": {
+            "parts": [
+              {
+                "d": "M50 -92 C70 -92 74 -108 70 -124 C66 -138 74 -148 84 -142 C90 -128 90 -84 66 -78 Z",
+                "ink": "marigold"
+              },
+              {
+                "d": "M-90 -100 L58 -194 L78 -186 L-62 -90 Z",
+                "ink": "beetroot"
+              },
+              {
+                "d": "M34 -172 L40 -168 L26 -84 L18 -84 Z",
+                "ink": "straw"
+              },
+              {
+                "d": "M-36 -84 L-44 -146 L-22 -132 L2 -132 L22 -148 L18 -84 Z",
+                "ink": "marigold"
+              },
+              {
+                "d": "M-30 -116 L-18 -124 L-10 -112 L-22 -108 Z M0 -112 L10 -124 L18 -114 L8 -108 Z",
+                "ink": "white"
+              },
+              {
+                "d": "M-22 -120 h5 v11 h-5 Z M6 -120 h5 v11 h-5 Z M-12 -104 L-2 -104 L-7 -98 Z",
+                "ink": "night"
+              },
+              {
+                "d": "M-94 -96 L94 -92 L92 -58 L66 -54 L-74 -54 L-94 -62 Z",
+                "ink": "aubergine"
+              },
+              {
+                "d": "M-100 -74 L-54 -74 L-54 -60 L-100 -60 Z",
+                "ink": "white"
+              },
+              {
+                "d": "M-92 -74 h6 v8 h-6 Z M-80 -74 h6 v8 h-6 Z M-68 -74 h6 v8 h-6 Z",
+                "ink": "night"
+              },
+              {
+                "d": "M-72 -56 L-52 -56 L-56 -8 L-50 0 L-72 0 L-66 -8 Z M56 -56 L78 -56 L74 -8 L80 0 L58 0 L64 -8 Z M-8 -56 L8 -56 L10 -16 L16 -10 L-16 -10 L-10 -16 Z",
+                "ink": "beetroot"
+              }
+            ]
+          },
+          "plot": "The strings are covered in ginger hair. The owner says it is dust. Everybody in the room knows, and only one of them is asleep on the armchair."
+        },
+        {
+          "line": "is it too late to add a harp",
+          "when": "1 August, 06:14",
+          "thing": "harp",
+          "plot": "The morning of the wedding. There is a lawn, and there is a piano in a van. Nobody in the film owns a harp, plays the harp or has asked for one."
+        },
+        {
+          "line": "how many heaters is too many heaters",
+          "when": "13 November, 21:38",
+          "thing": "heater",
+          "plot": "Tomorrow there will be nineteen people, one oven and one amplifier. The answer arrives a day late, at 21:40, in the dark. It is two."
+        },
+        {
+          "line": "do pianos get lighter if you take the lid off",
+          "when": "10 January, 17:52",
+          "thing": "piano",
+          "plot": "Two hundred and fourteen kilos on stair 23 of 38. The lid comes off. Now there are two things on the stairs."
+        },
+        {
+          "line": "what is the Welsh for pedal",
+          "when": "19 November, 16:05",
+          "thing": "leek",
+          "plot": "Welsh was given up in March. Eight months later there is one more question, asked from underneath a piano. The answer is “pedal”."
+        },
+        {
+          "line": "can you seat 61 people at one table",
+          "when": "3 June, 23:48",
+          "thing": "table",
+          "plot": "Yes, if it is eighteen metres long. Thirty down each side, one at the end, and a hole in the hedge for the last nine."
+        },
+        {
+          "line": "can a piano be homesick",
+          "when": "25 April, 00:20",
+          "plot": "One has come over from Lyon and will not stay in tune. Science says it is the damp. The tuner asks again after midnight."
+        },
+        {
+          "line": "is it normal for a starter to smell of nail varnish",
+          "when": "2 March, 07:02",
+          "thing": "jar",
+          "plot": "It lives in a jar and it is called Clementi. Yes, this is normal. What happens in May is not."
+        }
+      ],
+      "title": "Questions that could be *films*",
+      "body": "All eight are real, word for word, with the rest of the chat cut off. Turn the column with a finger. Tap a poster for the plot, which is mostly true as well.",
+      "proof": "counted",
+      "source": "Copied letter for letter out of eight chats, with the time they were sent. The posters are my own fault."
+    }
+  ]
+}

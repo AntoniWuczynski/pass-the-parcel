@@ -1,0 +1,12 @@
+{
+  "kind": "clock",
+  "name": "The clock",
+  "tag": "Any time will do",
+  "pages": [
+    { "view": "roosters", "title": "Soup, again", "roosters": [{ "time": "08:10" }, { "time": "12:45" }, { "time": "19:30" }] },
+    { "view": "strip", "title": "One long Monday", "panels": [{ "time": "07:00" }, { "time": "13:20" }, { "time": "18:55" }] },
+    { "view": "sun", "title": "Mostly noon" },
+    { "view": "bed", "title": "Not asleep" },
+    { "view": "awake", "title": "Nor was this" }
+  ]
+}

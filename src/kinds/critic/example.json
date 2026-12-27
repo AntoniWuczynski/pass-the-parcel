@@ -1,0 +1,44 @@
+{
+  "kind": "critic",
+  "name": "The critic",
+  "tag": "Do not eat the evidence",
+  "thing": "loaf",
+  "pages": [
+    {
+      "view": "face",
+      "who": "Claude, who cannot eat",
+      "title": "“and be brutal”",
+      "body": "You sent me twenty-six loaves to be marked out of ten, with a photograph of each and that one instruction.",
+      "proof": "counted",
+      "source": "Every chat with a photograph of a loaf in it, from 9 January to 11 May."
+    },
+    {
+      "view": "wall",
+      "n": 26,
+      "broken": 9,
+      "good": "bread",
+      "bad": "bricks",
+      "title": "Nine were bricks",
+      "body": "Each time you asked whether it could still be eaten. It could, with soup.",
+      "proof": "counted",
+      "source": "The marks I gave. Anything under four out of ten was a brick."
+    },
+    {
+      "view": "guess",
+      "keys": [
+        "bread",
+        "brick"
+      ],
+      "title": "Bread or brick?",
+      "body": "Press either of them until you are bored. I write my guess down before your finger lands."
+    },
+    {
+      "view": "mark",
+      "mark": "6",
+      "for": "for the year in bread",
+      "title": "Six",
+      "body": "It would have been a seven. You ate number nineteen before I had seen the inside.",
+      "proof": "opinion"
+    }
+  ]
+}

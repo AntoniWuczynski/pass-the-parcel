@@ -1,0 +1,14 @@
+{
+  "kind": "theatre",
+  "name": "もっと短く",
+  "tag": "Đến đây thôi",
+  "phrase": "もっと短くして",
+  "n": 1284,
+  "pages": [
+    { "view": "belt", "title": "「もっと短くして」", "body": "千二百八十四回。メールにも、献立にも、四秒の曲にも言った。", "proof": "counted", "source": "すべてのメッセージを数えた。" },
+    { "view": "faster", "title": "Двести слов, потом два", "body": "Письмо с извинениями переписывали семь раз. В последней версии было «Простите. Вторник?»", "proof": "estimated", "source": "По черновикам." },
+    { "view": "dark", "title": "ثم انطفأت الأنوار", "body": "قالت مرة واحدة: أطول قليلاً. لم يعرف أحد هنا أي ذراع يسحب.", "proof": "told", "source": "كما رُويت لي." },
+    { "view": "asked", "title": "“có ai ở đó không”", "body": "Mười một giây sau. Tôi vẫn đang tìm cái cần gạt.", "proof": "opinion", "source": "Tin nhắn tiếp theo." },
+    { "view": "yourturn", "body": "ろばは千二百八十四回きいた。ほかの言葉では動かない。" }
+  ]
+}

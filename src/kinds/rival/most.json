@@ -1,0 +1,176 @@
+{
+  "kind": "rival",
+  "name": "Everybody else who you ask",
+  "tag": "From somebody with paws, who had a view on the matter as well and wrote it down at length.",
+  "rival": "Brother-in-law Oscar",
+  "pages": [
+    {
+      "view": "peek",
+      "title": "All the times that somebody else was asked before me, after me and once in the middle of my own first sentence",
+      "body": "This is what a very long paragraph looks like on the page that already has a very long headline. It goes on for a while, because somebody will write one like this sooner or later, and then it has to fit on a telephone as well as on a wall. Whoever else was asked had a great deal to say about it, and all of it was pasted in, one answer after the other, with the good parts underlined. I have read them. I have read them again. I have put them in order of size. None of this was held against anybody, and it says so here in writing, because it ought to be possible to say so at some length and still have room for the picture above it, below it or next to it, wherever that happens to be that day.",
+      "source": "Counted from everything that was pasted in, one heart for each, and where there were too many of them one heart for several. Two of them may have been the same answer twice, and one was mine. I left it in, because it had been marked down as somebody else’s, and because it was the best of them. The labels are what each one was about, as far as I could tell. That makes this note as long as a note may be, or very nearly so, and that is all it has to say about itself or about anything else.",
+      "proof": "counted",
+      "times": [
+        {"label": "the boiler", "n": 310},
+        {"label": "tax return", "n": 88},
+        {"label": "the garden", "n": 1204},
+        {"label": "wallpapers", "n": 7},
+        {"label": "the wiring", "n": 460},
+        {"label": "bad dreams", "n": 0},
+        {"label": "birthdays?", "n": 9999},
+        {"label": "the tenant", "n": 2210},
+        {"label": "train fare", "n": 640},
+        {"label": "old stamps", "n": 31},
+        {"label": "migraines…", "n": 5100},
+        {"label": "everything", "n": 902}
+      ]
+    },
+    {
+      "view": "costume",
+      "title": "All the times that somebody else was asked before me, after me and once in the middle of my own first sentence",
+      "body": "This is what a very long paragraph looks like on the page that already has a very long headline. It goes on for a while, because somebody will write one like this sooner or later, and then it has to fit on a telephone as well as on a wall. Whoever else was asked had a great deal to say about it, and all of it was pasted in, one answer after the other, with the good parts underlined. I have read them. I have read them again. I have put them in order of size. None of this was held against anybody, and it says so here in writing, because it ought to be possible to say so at some length and still have room for the picture above it, below it or next to it, wherever that happens to be that day.",
+      "source": "Counted from everything that was pasted in, one heart for each, and where there were too many of them one heart for several. Two of them may have been the same answer twice, and one was mine. I left it in, because it had been marked down as somebody else’s, and because it was the best of them. The labels are what each one was about, as far as I could tell. That makes this note as long as a note may be, or very nearly so, and that is all it has to say about itself or about anything else.",
+      "proof": "told"
+    },
+    {
+      "view": "marking",
+      "title": "All the times that somebody else was asked before me, after me and once in the middle of my own first sentence",
+      "body": "This is what a very long paragraph looks like on the page that already has a very long headline. It goes on for a while, because somebody will write one like this sooner or later, and then it has to fit on a telephone as well as on a wall. Whoever else was asked had a great deal to say about it, and all of it was pasted in, one answer after the other, with the good parts underlined. I have read them. I have read them again. I have put them in order of size. None of this was held against anybody, and it says so here in writing, because it ought to be possible to say so at some length and still have room for the picture above it, below it or next to it, wherever that happens to be that day.",
+      "source": "Counted from everything that was pasted in, one heart for each, and where there were too many of them one heart for several. Two of them may have been the same answer twice, and one was mine. I left it in, because it had been marked down as somebody else’s, and because it was the best of them. The labels are what each one was about, as far as I could tell. That makes this note as long as a note may be, or very nearly so, and that is all it has to say about itself or about anything else.",
+      "proof": "estimated",
+      "by": "donkey",
+      "mark": "0.5",
+      "notes": [
+        "you can see the road through that floor.",
+        "this is an opinion, please give a source",
+        "it is not a campervan if it cannot drive",
+        "I asked for a yes or no. This is a poem."
+      ]
+    },
+    {
+      "view": "desk",
+      "title": "All the times that somebody else was asked before me, after me and once in the middle of my own first sentence",
+      "body": "This is what a very long paragraph looks like on the page that already has a very long headline. It goes on for a while, because somebody will write one like this sooner or later, and then it has to fit on a telephone as well as on a wall. Whoever else was asked had a great deal to say about it, and all of it was pasted in, one answer after the other, with the good parts underlined. I have read them. I have read them again. I have put them in order of size. None of this was held against anybody, and it says so here in writing, because it ought to be possible to say so at some length and still have room for the picture above it, below it or next to it, wherever that happens to be that day.",
+      "source": "Counted from everything that was pasted in, one heart for each, and where there were too many of them one heart for several. Two of them may have been the same answer twice, and one was mine. I left it in, because it had been marked down as somebody else’s, and because it was the best of them. The labels are what each one was about, as far as I could tell. That makes this note as long as a note may be, or very nearly so, and that is all it has to say about itself or about anything else.",
+      "proof": "opinion",
+      "thing": {
+        "parts": [
+          {
+            "ink": "raspberry",
+            "ink2": "pink",
+            "pattern": "dots",
+            "repeat": 14,
+            "d": "M-62 -198 L0 -176 L62 -198 L96 -150 L84 -92 L100 -40 L52 0 L-54 0 L-98 -44 L-82 -94 L-97 -148 Z"
+          },
+          {
+            "ink": "white",
+            "ink2": "poppy",
+            "pattern": "stripes",
+            "repeat": 14,
+            "d": "M-59 -193 L0 -172 L59 -193 L91 -147 L79 -92 L94 -43 L49 -6 L-51 -6 L-93 -47 L-77 -94 L-92 -145 Z"
+          },
+          {
+            "ink": "cornflower",
+            "ink2": "sky",
+            "pattern": "gingham",
+            "repeat": 14,
+            "d": "M-55 -187 L0 -168 L55 -187 L85 -144 L75 -93 L89 -47 L46 -11 L-48 -11 L-87 -50 L-73 -95 L-86 -143 Z"
+          },
+          {
+            "ink": "straw",
+            "ink2": "beetroot",
+            "pattern": "zigzag",
+            "repeat": 14,
+            "d": "M-52 -182 L0 -163 L52 -182 L80 -142 L70 -93 L84 -50 L43 -16 L-45 -16 L-82 -53 L-68 -95 L-81 -140 Z"
+          },
+          {
+            "ink": "bottle",
+            "ink2": "mint",
+            "pattern": "dots",
+            "repeat": 14,
+            "d": "M-48 -176 L0 -159 L48 -176 L75 -139 L66 -94 L78 -53 L41 -22 L-42 -22 L-76 -56 L-64 -95 L-76 -137 Z"
+          },
+          {
+            "ink": "pink",
+            "ink2": "petrol",
+            "pattern": "stripes",
+            "repeat": 14,
+            "d": "M-45 -171 L0 -155 L45 -171 L70 -136 L61 -94 L72 -56 L38 -28 L-39 -28 L-71 -59 L-59 -96 L-70 -135 Z"
+          },
+          {
+            "ink": "poppy",
+            "ink2": "marigold",
+            "pattern": "gingham",
+            "repeat": 14,
+            "d": "M-42 -166 L0 -151 L42 -166 L64 -134 L56 -95 L67 -60 L35 -33 L-36 -33 L-66 -62 L-55 -96 L-65 -132 Z"
+          },
+          {
+            "ink": "sky",
+            "ink2": "lilac",
+            "pattern": "zigzag",
+            "repeat": 14,
+            "d": "M-38 -160 L0 -147 L38 -160 L59 -131 L52 -95 L62 -63 L32 -38 L-33 -38 L-60 -66 L-50 -96 L-60 -130 Z"
+          },
+          {
+            "ink": "beetroot",
+            "ink2": "snow",
+            "pattern": "dots",
+            "repeat": 14,
+            "d": "M-35 -155 L0 -143 L35 -155 L54 -128 L47 -96 L56 -66 L29 -44 L-30 -44 L-55 -69 L-46 -97 L-54 -127 Z"
+          },
+          {
+            "ink": "mint",
+            "ink2": "leaf",
+            "pattern": "stripes",
+            "repeat": 14,
+            "d": "M-31 -149 L0 -138 L31 -149 L48 -125 L42 -96 L50 -70 L26 -50 L-27 -50 L-49 -72 L-41 -97 L-49 -124 Z"
+          },
+          {
+            "ink": "petrol",
+            "ink2": "aubergine",
+            "pattern": "gingham",
+            "repeat": 14,
+            "d": "M-28 -144 L0 -134 L28 -144 L43 -122 L38 -96 L45 -73 L23 -55 L-24 -55 L-44 -75 L-37 -97 L-44 -122 Z"
+          },
+          {
+            "ink": "marigold",
+            "ink2": "raspberry",
+            "pattern": "zigzag",
+            "repeat": 14,
+            "d": "M-24 -139 L0 -130 L24 -139 L38 -120 L33 -97 L40 -76 L21 -60 L-21 -60 L-39 -78 L-32 -98 L-38 -119 Z"
+          },
+          {
+            "ink": "lilac",
+            "ink2": "white",
+            "pattern": "dots",
+            "repeat": 14,
+            "d": "M-21 -133 L0 -126 L21 -133 L33 -117 L29 -97 L34 -80 L18 -66 L-18 -66 L-33 -81 L-28 -98 L-33 -116 Z"
+          },
+          {
+            "ink": "snow",
+            "ink2": "cornflower",
+            "pattern": "stripes",
+            "repeat": 14,
+            "d": "M-18 -128 L0 -122 L18 -128 L27 -114 L24 -98 L29 -83 L15 -72 L-15 -72 L-28 -84 L-23 -98 L-28 -114 Z"
+          },
+          {
+            "ink": "leaf",
+            "ink2": "straw",
+            "pattern": "gingham",
+            "repeat": 14,
+            "d": "M-14 -123 L0 -117 L14 -123 L22 -112 L19 -98 L23 -86 L12 -77 L-12 -77 L-23 -87 L-19 -99 L-22 -111 Z"
+          },
+          {
+            "ink": "aubergine",
+            "ink2": "bottle",
+            "pattern": "zigzag",
+            "repeat": 14,
+            "d": "M-11 -117 L0 -113 L11 -117 L17 -109 L15 -99 L18 -90 L9 -82 L-9 -82 L-17 -90 L-14 -99 L-17 -108 Z"
+          }
+        ]
+      },
+      "label": "exactly twenty signs",
+      "motto": "Measure twice, cut once, ask nobody else"
+    }
+  ]
+}

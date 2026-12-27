@@ -1,0 +1,20 @@
+{
+  "kind": "graves",
+  "name": "ما تركناه خلفنا",
+  "tag": "どうか静かに",
+  "graves": [
+    { "name": "تعلّم العود", "years": "من يناير إلى مارس", "words": "هل يمكن أن أتعلّم العود من دون عود؟", "thing": "piano" },
+    { "name": "Утренние пробежки", "years": "3–5 марта", "words": "А если бегать вечером, это считается?" },
+    { "name": "手作りパンの修業", "years": "春のあいだ", "words": "石よりは柔らかいパンの焼き方を教えて", "thing": "loaf" },
+    { "name": "Học đàn tranh", "years": "Tháng Tư", "words": "Có cần phải có đàn không?" },
+    { "name": "الاستيقاظ في الخامسة فجرا", "words": "خمس دقائق أخرى" },
+    { "name": "Роман о бабушке и о море", "thing": "loaf" },
+    { "name": "毎朝五時に起きる", "years": "二日間" }
+  ],
+  "pages": [
+    { "view": "graveyard", "title": "سبع أفكار *في سلام*", "body": "المس حجراً لتسمع آخر ما قاله.", "proof": "counted", "source": "مثال." },
+    { "view": "brief", "name": "毎朝五時に起きるという約束", "born": "六月二日の夜九時", "died": "六月三日の朝五時", "title": "Одна ночь в июне", "body": "Он прожил восемь часов и ни разу не проснулся.", "proof": "opinion" },
+    { "view": "visit", "name": "手作りパンの修業", "says": "まだ生きています。水をください。", "title": "八か月後のこと", "body": "十一月になって、また聞かれました。", "proof": "counted", "source": "例です。" },
+    { "view": "survivors", "title": "Vẫn còn đi được", "body": "Không ai phải nhắc bạn làm những việc này.", "things": [{ "name": "بيانو جدّتي القديم", "thing": "piano" }, { "name": "Воскресный суп", "thing": "loaf" }, { "name": "猫のいる階段の三十八段", "thing": "piano" }, { "name": "Chợ hoa ngày Tết", "thing": "loaf" }], "proof": "opinion" }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "kind": "dreams",
+  "name": "What I dream about",
+  "tag": "Do not wake it. It has only just gone off.",
+  "pages": [
+    {
+      "view": "drawers",
+      "title": "At night I am a filing cabinet",
+      "body": "In January I had three notes about you. By December there were forty-one. Go on, pull a drawer. I sleep through most things.",
+      "proof": "counted",
+      "source": "My own notes about Juno, counted on 4 January and on 20 December.",
+      "drawers": [
+        {
+          "label": "The stairs",
+          "note": "There are 38 stairs.",
+          "n": 9
+        },
+        {
+          "label": "The landlord",
+          "note": "Between ten and six, never on a Sunday."
+        },
+        {
+          "label": "Bread",
+          "note": "Do not ask how the bread was. Wait to be told."
+        },
+        {
+          "label": "Harps, urgent"
+        }
+      ]
+    },
+    {
+      "view": "sheep",
+      "title": "Nine of them say 38 stairs",
+      "body": "I count my notes about you until I nod off. Every fourth or fifth one is the stairs.",
+      "from": 3,
+      "n": 41,
+      "label": "notes about you",
+      "proof": "counted",
+      "source": "My own notes about Juno, 4 January to 20 December."
+    },
+    {
+      "view": "envelopes",
+      "title": "You post things to yourself, and I am the letterbox",
+      "body": "In March you asked me to remind you of something in spring. In April I did, and you asked who had put me up to it.",
+      "proof": "told",
+      "source": "Our conversations about the allotment, 3 March to 19 August.",
+      "letters": [
+        "Remind me in spring that I hate the allotment form.",
+        "What was I going to ask you?",
+        "Is this about the form?"
+      ]
+    },
+    {
+      "view": "cake",
+      "title": "I filed your sourdough under pets",
+      "body": "Clementi was hungry, sulked in the cold and could not be left alone for a weekend. After four months you asked me how deep to dig. I saw no reason to move the file.",
+      "proof": "told",
+      "source": "Our conversations about Clementi, 9 January to 16 May.",
+      "label": "Pet",
+      "candles": 4,
+      "thing": "jar"
+    }
+  ]
+}

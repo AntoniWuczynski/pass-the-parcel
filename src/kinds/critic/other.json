@@ -1,0 +1,43 @@
+{
+  "kind": "critic",
+  "name": "審査員",
+  "tag": "Ещё сорок восемь, и можно домой",
+  "pages": [
+    {
+      "view": "face",
+      "who": "審査員、朝からずっと",
+      "title": "今日は厳しく*お願いします*",
+      "body": "写真が四十八枚。先入観なしで、とのことでした。",
+      "proof": "counted",
+      "source": "例です。"
+    },
+    {
+      "view": "wall",
+      "n": 48,
+      "broken": 7,
+      "good": "сдано",
+      "bad": "не сдано",
+      "title": "Семь из *сорока восьми*",
+      "body": "Остальные приняты без вопросов.",
+      "proof": "counted",
+      "source": "Пример."
+    },
+    {
+      "view": "guess",
+      "keys": [
+        "نعم",
+        "لا"
+      ],
+      "title": "نعم أم *لا*؟",
+      "body": "اضغط على أيّهما كما تشاء ومتى تشاء. أنا أكتب تخميني أولاً."
+    },
+    {
+      "view": "mark",
+      "mark": "合",
+      "for": "cho cả một năm trời",
+      "title": "Đậu rồi, *nhưng mà*",
+      "body": "Giám khảo đã từng gặp trường hợp tệ hơn, nhưng không phải hôm nay.",
+      "proof": "opinion"
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "kind": "middle",
+  "name": "The middle of the parcel.",
+  "tag": "This is the very last layer of them all, and the tag on it is as long as a tag can possibl",
+  "paper": "The pattern on the paper is explained in three hundred characters, which is a great many for a pattern. The pattern on the paper is explained in three hundred characters, which is a great many for a pattern. The pattern on the paper is explained in three hundred characters, which is a great many for",
+  "weather": "leaves",
+  "pages": [
+    {
+      "view": "box",
+      "title": "This headline is as long as a headline may be, and the box, the town and the goose have to live with that all",
+      "body": "Two hundred and eighty characters are what a page in this chapter has for its words, because the box, the town and the goose all want to be seen as well. That is still a good deal more than most people read before they touch something. The goose has read it twice, and has some no",
+      "proof": "counted",
+      "source": "A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, an"
+    },
+    {
+      "view": "grid",
+      "n": 9999999,
+      "label": "things on a very long list ind",
+      "title": "This headline is as long as a headline may be, and the box, the town and the goose have to live with that all",
+      "body": "Two hundred and eighty characters are what a page in this chapter has for its words, because the box, the town and the goose all want to be seen as well. That is still a good deal more than most people read before they touch something. The goose has read it twice, and has some no",
+      "proof": "counted",
+      "source": "A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, an"
+    },
+    {
+      "view": "gift",
+      "thing": {
+        "parts": [
+          {
+            "d": "M-100 0 L-100 -200 L100 -200 L100 0 Z",
+            "ink": "poppy",
+            "pattern": "dots",
+            "ink2": "white",
+            "repeat": 14
+          },
+          {
+            "d": "M-48 -152 L-46 -197 L-3 -198 L-2 -153 Z",
+            "ink": "cornflower"
+          },
+          {
+            "d": "M2 -152 L4 -197 L47 -198 L48 -153 Z",
+            "ink": "leaf"
+          },
+          {
+            "d": "M52 -152 L54 -197 L97 -198 L98 -153 Z",
+            "ink": "marigold",
+            "pattern": "dots",
+            "ink2": "white",
+            "repeat": 14
+          },
+          {
+            "d": "M-98 -102 L-96 -147 L-53 -148 L-52 -103 Z",
+            "ink": "raspberry"
+          },
+          {
+            "d": "M-48 -102 L-46 -147 L-3 -148 L-2 -103 Z",
+            "ink": "petrol"
+          },
+          {
+            "d": "M2 -102 L4 -147 L47 -148 L48 -103 Z",
+            "ink": "straw",
+            "pattern": "dots",
+            "ink2": "white",
+            "repeat": 14
+          },
+          {
+            "d": "M52 -102 L54 -147 L97 -148 L98 -103 Z",
+            "ink": "lilac"
+          },
+          {
+            "d": "M-98 -52 L-96 -97 L-53 -98 L-52 -53 Z",
+            "ink": "pink"
+          },
+          {
+            "d": "M-48 -52 L-46 -97 L-3 -98 L-2 -53 Z",
+            "ink": "bottle",
+            "pattern": "dots",
+            "ink2": "white",
+            "repeat": 14
+          },
+          {
+            "d": "M2 -52 L4 -97 L47 -98 L48 -53 Z",
+            "ink": "beetroot"
+          },
+          {
+            "d": "M52 -52 L54 -97 L97 -98 L98 -53 Z",
+            "ink": "mint"
+          },
+          {
+            "d": "M-98 -2 L-96 -47 L-53 -48 L-52 -3 Z",
+            "ink": "tissue",
+            "pattern": "dots",
+            "ink2": "white",
+            "repeat": 14
+          },
+          {
+            "d": "M-48 -2 L-46 -47 L-3 -48 L-2 -3 Z",
+            "ink": "sky"
+          },
+          {
+            "d": "M2 -2 L4 -47 L47 -48 L48 -3 Z",
+            "ink": "white"
+          },
+          {
+            "d": "M52 -2 L54 -47 L97 -48 L98 -3 Z",
+            "ink": "aubergine",
+            "pattern": "dots",
+            "ink2": "white",
+            "repeat": 14
+          }
+        ]
+      },
+      "card": "This card has sixty characters on it, which is the most it t",
+      "title": "This headline is as long as a headline may be, and the box, the town and the goose have to live with that all",
+      "body": "Two hundred and eighty characters are what a page in this chapter has for its words, because the box, the town and the goose all want to be seen as well. That is still a good deal more than most people read before they touch something. The goose has read it twice, and has some no",
+      "proof": "opinion",
+      "source": "A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, an"
+    },
+    {
+      "view": "replies",
+      "title": "Sixty characters is all the headline there is room for up he",
+      "body": "A hundred and fifty characters go beside the cards. They need the room themselves, because somebody is going to write on them with a feather. A goose,",
+      "proof": "opinion",
+      "source": "A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, an",
+      "cards": [
+        "Ninety characters is a long question, and there may be three of them one below the other,",
+        "Ninety characters is a long question, and there may be three of them one below the other,",
+        "Ninety characters is a long question, and there may be three of them one below the other,"
+      ]
+    },
+    {
+      "view": "walk",
+      "title": "This headline is as long as a headline may be, and the box, the town and the goose have to live with that all",
+      "body": "Two hundred and eighty characters are what a page in this chapter has for its words, because the box, the town and the goose all want to be seen as well. That is still a good deal more than most people read before they touch something. The goose has read it twice, and has some no",
+      "proof": "told",
+      "source": "A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, an"
+    },
+    {
+      "view": "credits",
+      "title": "This headline is as long as a headline may be, and the box,",
+      "body": "The credits have two hundred and twenty characters for whatever is said instead of the three sentences that are true of every parcel. The names of the seasons, the cat and the people who were kept awake go underneath it.",
+      "proof": "estimated",
+      "source": "A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, an",
+      "lines": [
+        "Forty-five characters are all that a line has",
+        "And here are another forty-five of them, look",
+        "Nobody was ever told that they had to be used",
+        "There may be four, and this is the last of it"
+      ]
+    },
+    {
+      "view": "encore",
+      "title": "This headline is as long as a headline may be, and the box, the town and the goose have to live with that all",
+      "body": "Two hundred and eighty characters are what a page in this chapter has for its words, because the box, the town and the goose all want to be seen as well. That is still a good deal more than most people read before they touch something. The goose has read it twice, and has some no",
+      "proof": "opinion",
+      "source": "A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, and it is there all the same for the one person who does. A source may have five hundred characters, which is more than anybody will read, an"
+    }
+  ]
+}

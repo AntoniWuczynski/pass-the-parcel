@@ -1,0 +1,23 @@
+{
+ "kind": "stage",
+ "name": "A theatre",
+ "tag": "Curtain",
+ "pages": [
+  {
+   "view": "one",
+   "title": "It begins"
+  },
+  {
+   "view": "two",
+   "title": "Then something happens"
+  },
+  {
+   "view": "three",
+   "title": "It gets worse"
+  },
+  {
+   "view": "four",
+   "title": "Everybody goes home"
+  }
+ ]
+}

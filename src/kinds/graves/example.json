@@ -1,0 +1,98 @@
+{
+  "kind": "graves",
+  "name": "The graveyard",
+  "tag": "Handle gently. One of them is only resting",
+  "graves": [
+    {
+      "name": "Clementi",
+      "years": "9 January to 11 May",
+      "words": "it has gone pink, is that a flavour",
+      "thing": "jar"
+    },
+    {
+      "name": "Welsh",
+      "years": "5 January to 14 March",
+      "words": "is there a Welsh word for never mind",
+      "thing": "dragon"
+    },
+    {
+      "name": "The marathon",
+      "years": "1 to 14 February",
+      "words": "does running for the bus count",
+      "thing": "running-shoe"
+    },
+    {
+      "name": "Lower the Lid",
+      "years": "2 June, 20:10 to 22:45",
+      "words": "what do people do after the jingle",
+      "thing": "microphone"
+    },
+    {
+      "name": "The campervan",
+      "years": "16 May to 3 October",
+      "words": "how soft is too soft, for a floor",
+      "thing": "campervan"
+    }
+  ],
+  "pages": [
+    {
+      "view": "graveyard",
+      "title": "Five good ideas, *at rest*",
+      "body": "Tap a stone and it repeats the last thing you asked me about it. Candles are free.",
+      "proof": "counted",
+      "source": "The last question in the last chat about each of them. The dates are the first and the last chat."
+    },
+    {
+      "view": "brief",
+      "name": "Lower the Lid",
+      "born": "2 June, 20:10",
+      "died": "2 June, 22:45",
+      "things": [
+        "microphone",
+        "headphones",
+        "list"
+      ],
+      "title": "One evening in June",
+      "body": "By ten o’clock your podcast had a name, a jingle and nine guests. By a quarter to eleven it was over. There was no time for an episode.",
+      "proof": "counted",
+      "source": "One chat on 2 June, first message at 20:10, last at 22:45."
+    },
+    {
+      "view": "visit",
+      "name": "Welsh",
+      "says": "Pedal.",
+      "title": "“what is the Welsh for pedal”",
+      "body": "You asked on 19 November, eight months after we buried it. The Welsh for pedal is pedal. You had it in you all along.",
+      "proof": "counted",
+      "source": "The last lesson was on 14 March, the question came on 19 November."
+    },
+    {
+      "view": "survivors",
+      "things": [
+        {
+          "name": "The piano",
+          "thing": "piano"
+        },
+        {
+          "name": "38 stairs",
+          "thing": "stairs"
+        },
+        {
+          "name": "The council’s letter",
+          "thing": "letter"
+        },
+        {
+          "name": "Your sister’s marriage",
+          "thing": "wedding-cake"
+        },
+        {
+          "name": "The landlord",
+          "thing": "key"
+        }
+      ],
+      "title": "Still on their feet",
+      "body": "Nobody made a plan for any of these. There was a plan for the marathon.",
+      "proof": "opinion"
+    }
+  ]
+}

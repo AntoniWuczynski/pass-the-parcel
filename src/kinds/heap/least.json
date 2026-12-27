@@ -1,0 +1,10 @@
+{
+  "kind": "heap",
+  "name": "The heap",
+  "tag": "Mostly soup",
+  "groups": [{ "name": "soup" }, { "name": "the boiler" }],
+  "pages": [
+    { "view": "pile", "title": "Everything" },
+    { "view": "shape", "title": "It was a loaf", "thing": "loaf" }
+  ]
+}

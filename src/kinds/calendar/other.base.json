@@ -1,0 +1,30 @@
+{
+  "language": "vi",
+  "name": "Thảo",
+  "cover": {
+    "to": "Thảo, Đà Nẵng",
+    "contents": "52 cuộc trò chuyện",
+    "weight": "nặng hơn vẻ ngoài"
+  },
+  "counts": {
+    "unit": "cuộc trò chuyện",
+    "from": "2026-10-26",
+    "days": [1, 2, 0, 4, 0, 0, 1, 3, 5, 1, 0, 0, 2, 1, 1, 0, 6, 2, 0, 0, 1, 0, 3, 0, 0, 1, 1, 0, 2, 0, 0, 0, 4, 1, 0, 0, 1, 2, 0, 0, 1, 0, 3, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 1, 0]
+  },
+  "ui": {
+    "counted": "đã đếm",
+    "estimated": "ước chừng",
+    "told": "bạn kể cho tôi",
+    "opinion": "ý kiến của tôi",
+    "calendarOff": "Xé một tờ lịch",
+    "calendarBack": "Dán lại một tờ",
+    "calendarBird": "Con chim vẽ",
+    "calendarCount": "*{day}*, {n} trên {total} {unit}",
+    "calendarSilent": "*{day}*, không một lời",
+    "calendarStamp": "Con dấu: {label}",
+    "calendarCounted": "Có người đã đếm hết. Lúc thì là máy, lúc thì là tôi, dò từng dòng một.",
+    "calendarEstimated": "Tôi có căn cứ, nhưng không đủ để đếm.",
+    "calendarTold": "Chính bạn nói vậy. Tôi không kiểm tra.",
+    "calendarOpinion": "Không ai đếm được điều này. Tôi chỉ nghĩ vậy thôi."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "kind": "places",
+  "name": "Out",
+  "tag": "Not far",
+  "pages": [
+    {
+      "view": "route",
+      "title": "There",
+      "stops": [
+        {
+          "name": "Porto",
+          "lat": 41.15,
+          "lon": -8.61
+        },
+        {
+          "name": "Braga",
+          "lat": 41.55,
+          "lon": -8.42
+        }
+      ]
+    },
+    {
+      "view": "island",
+      "title": "Away"
+    },
+    {
+      "view": "border",
+      "title": "Papers",
+      "asks": "Name?"
+    },
+    {
+      "view": "postcard",
+      "title": "Home",
+      "text": "Raining."
+    }
+  ]
+}

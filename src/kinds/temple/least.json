@@ -1,0 +1,36 @@
+{
+  "kind": "temple",
+  "name": "Sums",
+  "tag": "Small ones",
+  "pages": [
+    {
+      "view": "eater",
+      "title": "Lunch"
+    },
+    {
+      "view": "columns",
+      "title": "Rent",
+      "columns": [
+        {
+          "label": "Rent",
+          "n": 2
+        },
+        {
+          "label": "Cake",
+          "n": 1
+        }
+      ]
+    },
+    {
+      "view": "bell",
+      "title": "Still nothing",
+      "from": "2026-12-01"
+    },
+    {
+      "view": "stairs",
+      "title": "One down",
+      "n": 1,
+      "of": 2
+    }
+  ]
+}

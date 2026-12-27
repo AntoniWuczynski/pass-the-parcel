@@ -1,0 +1,25 @@
+{
+  "kind": "dreams",
+  "name": "At night",
+  "tag": "Asleep",
+  "pages": [
+    {
+      "view": "drawers",
+      "title": "It sleeps"
+    },
+    {
+      "view": "sheep",
+      "title": "Three",
+      "n": 3
+    },
+    {
+      "view": "envelopes",
+      "title": "To you, from you"
+    },
+    {
+      "view": "cake",
+      "title": "Not quite",
+      "label": "Soup"
+    }
+  ]
+}

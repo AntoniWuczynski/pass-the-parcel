@@ -1,0 +1,13 @@
+{
+  "kind": "theatre",
+  "name": "Why",
+  "tag": "But why",
+  "phrase": "why",
+  "pages": [
+    { "view": "belt", "title": "“why”" },
+    { "view": "faster", "title": "But why" },
+    { "view": "dark", "title": "Because" },
+    { "view": "asked", "title": "“why because”" },
+    { "view": "yourturn" }
+  ]
+}

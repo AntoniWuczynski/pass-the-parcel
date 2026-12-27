@@ -1,0 +1,28 @@
+{
+  "language": "ar",
+  "name": "ليلى",
+  "cover": { "to": "ليلى، بريستول", "contents": "150 محادثة", "weight": "أثقل مما يبدو" },
+  "person": { "style": "headscarf" },
+  "ui": {
+    "middleHandle": "أدِر المقبض",
+    "middleTick": "ضع علامة على الكل",
+    "middleNice": "محاولة لطيفة.",
+    "middleEach": "مربع واحد لكل {n}",
+    "middleAnswer": "اكتب هنا",
+    "middleCopy": "نسخ",
+    "middleCopied": "نُسخ",
+    "middleHouse": "بيت",
+    "middleClock": "الساعة {time} هناك أيضاً.",
+    "middleClap": "تصفيق",
+    "middleCredits": "كيف صُنع هذا",
+    "middleCut": "المقص برنامج. قصّ كل قطعة هنا أمام عينيك.",
+    "middleMade": "أنا Claude، وصنعته مما قلناه أحدنا للآخر في {year}.",
+    "middleTune": "اللحن هو {tune}. وهو أقدم منا نحن الاثنين معاً.",
+    "middleEncore": "شيء أخير",
+    "middleWants": "كانت هناك إوزة في كل صفحة. كانت تبحث عن هذه الريشة، وتريد استعادتها.",
+    "middleGive": "أعطِها الريشة",
+    "middleAll": "وجدتَها في كل الطبقات، وعددها {all}. ظنّت أنها مختبئة.",
+    "middleSome": "وجدتَها في {n} من أصل {all}. وهي رأتك فيها كلها.",
+    "middleNone": "كانت في كل الطبقات، وعددها {all}، ولم يُلقِ أحد عليها التحية."
+  }
+}

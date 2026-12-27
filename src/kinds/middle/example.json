@@ -1,0 +1,15 @@
+{
+  "kind": "middle",
+  "name": "The middle",
+  "tag": "The last one. It has been playing all along",
+  "weather": "snow",
+  "pages": [
+    { "view": "box", "title": "So this is where the music came from", "body": "The handle goes both ways. The tune only goes forwards." },
+    { "view": "grid", "n": 37, "label": "questions nobody answered", "title": "37", "body": "That is how many of our chats end with a question from me, and then nothing. Nine of them were “Shall I make it shorter?”", "proof": "counted", "source": "Every chat where the last message is mine and ends with a question mark." },
+    { "view": "gift", "thing": "piano", "card": "You invite them.", "title": "The first question of the year has an answer", "body": "You asked it on 4 January at 21:12, “how do I tell my landlord the piano is not a flat-pack item”. You found the answer yourself on 14 November, with nineteen people in the flat and no electricity.", "proof": "opinion" },
+    { "view": "replies", "title": "Three of the 37, if you have a minute", "body": "What you write stays in this browser. I can’t see it, so copy it and bring it to me.", "cards": ["What did the landlord sing when the lights went out?", "Your aunt at table 3, was that on purpose?", "You asked for the Welsh for pedal. Did the piano understand?"] },
+    { "view": "walk", "title": "38 stairs, and no piano this time", "body": "When the music stops, whoever is holding the parcel gets to keep it. That is you." },
+    { "view": "credits", "lines": ["In memory of Clementi, a sourdough starter.", "No piano was moved for this parcel.", "The landlord has not seen it yet."] },
+    { "view": "encore" }
+  ]
+}

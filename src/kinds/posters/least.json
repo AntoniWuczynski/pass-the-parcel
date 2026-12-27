@@ -1,0 +1,25 @@
+{
+ "kind": "posters",
+ "name": "Films",
+ "tag": "Three of them",
+ "pages": [
+  {
+   "view": "column",
+   "title": "Now showing",
+   "posters": [
+    {
+     "line": "why bees",
+     "plot": "Nobody answers."
+    },
+    {
+     "line": "how long is a week",
+     "plot": "Seven days, until Thursday."
+    },
+    {
+     "line": "can fish be left handed",
+     "plot": "A study in two parts and a pond."
+    }
+   ]
+  }
+ ]
+}

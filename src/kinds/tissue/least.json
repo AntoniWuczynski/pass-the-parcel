@@ -1,0 +1,11 @@
+{
+  "kind": "tissue",
+  "name": "Tissue paper",
+  "tag": "Three sheets",
+  "picture": "home",
+  "sheets": [{ "name": "the boiler" }, { "name": "soup" }, { "name": "night shifts" }],
+  "pages": [
+    { "view": "apart", "title": "Three things" },
+    { "view": "together", "title": "One house" }
+  ]
+}

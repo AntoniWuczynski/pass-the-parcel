@@ -1,0 +1,68 @@
+{
+  "kind": "temple",
+  "name": "What it weighed",
+  "tag": "Lift with your knees.",
+  "pages": [
+    {
+      "view": "eater",
+      "title": "Clementi ate *31 kilos* of flour",
+      "body": "A sourdough starter wants feeding every day, whether you are hungry or not. You kept this one from 9 January to 11 May. In return there were 26 loaves, and nine of those were bricks.",
+      "proof": "told",
+      "source": "You kept count yourself, bag by bag. The nine bricks are your word.",
+      "jar": "kilos of flour",
+      "n": 31,
+      "thing": "flour"
+    },
+    {
+      "view": "columns",
+      "title": "What went up *38 stairs*",
+      "body": "Everything on this page was carried up by hand. The letter from the council weighed the least and took the longest.",
+      "proof": "estimated",
+      "source": "The piano is in its maker’s table, the flour was on the bags, and the Welsh course is mostly dictionary. The letter is one sheet and an envelope.",
+      "columns": [
+        {
+          "label": "The piano",
+          "n": 214,
+          "say": "214 kg"
+        },
+        {
+          "label": "The flour",
+          "n": 31,
+          "say": "31 kg"
+        },
+        {
+          "label": "The Welsh course",
+          "n": 3,
+          "say": "3 kg"
+        },
+        {
+          "label": "The letter",
+          "n": 0.02,
+          "say": "20 g"
+        }
+      ]
+    },
+    {
+      "view": "bell",
+      "title": "169 days for *one letter*",
+      "body": "On 3 March you wrote to the council about an allotment. On 19 August the council wrote back. They had received your application.",
+      "proof": "counted",
+      "source": "You asked me 36 times whether that was normal. I counted from the day you sent it to the day you read the answer out.",
+      "from": "2026-03-03",
+      "to": "2026-08-19",
+      "label": "Allotments"
+    },
+    {
+      "view": "stairs",
+      "title": "The piano got as far as *stair 23*",
+      "body": "It spent two nights there, from 10 to 12 January. 214 kilos, fifteen stairs short. On the second evening you tuned it, since it was there anyway.",
+      "proof": "told",
+      "source": "You wrote to me from stair 24, because you could not get past.",
+      "n": 23,
+      "of": 38,
+      "count": "up",
+      "thing": "piano",
+      "label": "Two nights"
+    }
+  ]
+}

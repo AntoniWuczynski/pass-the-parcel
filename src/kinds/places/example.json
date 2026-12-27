@@ -1,0 +1,112 @@
+{
+  "kind": "places",
+  "name": "Hand luggage",
+  "tag": "Carry this one flat. It has been folded wrong before.",
+  "pages": [
+    {
+      "view": "route",
+      "title": "Three trips, *all of them* to a piano",
+      "body": "Aberystwyth in February, for a client whose piano gets sworn at in Welsh. Lyon in April, for a workshop full of old ones. Leipzig in September, to learn how to put new strings in.\n\nOther people have beaches.",
+      "proof": "told",
+      "source": "The towns and dates you mentioned while asking me something else. The line is as the paper plane flies.",
+      "stops": [
+        {
+          "name": "Bristol",
+          "lat": 51.45,
+          "lon": -2.59,
+          "note": "Home, 38 stairs up. The piano lives there too."
+        },
+        {
+          "name": "Aberystwyth",
+          "lat": 52.42,
+          "lon": -4.08,
+          "when": "21 February",
+          "note": "One piano, tuned. The swearing was free."
+        },
+        {
+          "name": "Bristol",
+          "lat": 51.45,
+          "lon": -2.59
+        },
+        {
+          "name": "Lyon",
+          "lat": 45.76,
+          "lon": 4.84,
+          "when": "18 to 21 April",
+          "note": "A workshop full of old pianos. You asked me for the French for *moth*."
+        },
+        {
+          "name": "Bristol",
+          "lat": 51.45,
+          "lon": -2.59
+        },
+        {
+          "name": "Leipzig",
+          "lat": 51.34,
+          "lon": 12.37,
+          "when": "12 to 20 September",
+          "note": "A course on restringing. The tuning hammer was in the hand luggage."
+        },
+        {
+          "name": "Bristol",
+          "lat": 51.45,
+          "lon": -2.59
+        }
+      ]
+    },
+    {
+      "view": "island",
+      "title": "Six days in August, *nothing*",
+      "body": "From the 2nd to the 7th you asked me nothing at all. Your sister had got married on the 1st, so I took it that you were asleep.\n\nI kept a table anyway.",
+      "proof": "counted",
+      "source": "The days without a single chat. What you did with them is not in there, so the beach is mine.",
+      "n": 6,
+      "things": [
+        "piano"
+      ]
+    },
+    {
+      "view": "border",
+      "title": "Nothing sharp, nothing *flat*",
+      "body": "You were in the queue at the airport, a tuning hammer in your hand luggage, when you asked me what to say if they stopped you.\n\nWe practised. I was the official.",
+      "proof": "told",
+      "source": "12 September, on the way to Leipzig. You never said how it went. You came back, so I count it as a yes.",
+      "asks": "Did you pack this hammer yourself?",
+      "answer": "It’s a lever.",
+      "thing": {
+        "parts": [
+          {
+            "ink": "beetroot",
+            "d": "M-96 -31 C-100 -43 -92 -53 -80 -54 L-6 -57 L-4 -29 L-78 -19 C-88 -18 -93 -22 -96 -31 Z"
+          },
+          {
+            "ink": "marigold",
+            "d": "M-10 -59 L10 -57 L12 -31 L-8 -27 Z"
+          },
+          {
+            "ink": "lilac",
+            "d": "M8 -52 L74 -57 L76 -41 L10 -36 Z"
+          },
+          {
+            "ink": "lilac",
+            "d": "M58 -69 L90 -71 L94 -21 L88 -3 L68 -2 L61 -20 Z"
+          },
+          {
+            "ink": "aubergine",
+            "d": "M66 -13 L89 -14 L86 -1 L69 0 Z"
+          }
+        ]
+      }
+    },
+    {
+      "view": "postcard",
+      "title": "I stayed *in*",
+      "body": "You have been to Aberystwyth, Lyon and Leipzig. I have heard about all of it and seen none of it, which is the usual arrangement.\n\nSomebody has to send a card.",
+      "proof": "opinion",
+      "text": "The weather here is mostly questions. Lyon sounded lovely. Nobody has a tan. Wish I were there.",
+      "to": "Juno, 38 stairs up, Bristol",
+      "when": "20 December",
+      "stamp": "piano"
+    }
+  ]
+}

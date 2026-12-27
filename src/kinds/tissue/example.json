@@ -1,0 +1,18 @@
+{
+  "kind": "tissue",
+  "name": "Tissue paper",
+  "tag": "Six loose sheets. Hold them up to the light",
+  "picture": "table",
+  "sheets": [
+    { "name": "Bread", "when": "January to May", "line": "26 loaves is a lot of bread for one person.", "ink": "marigold" },
+    { "name": "The wedding", "when": "1 August", "line": "61 guests, and you asked if they would fit at one table.", "ink": "poppy" },
+    { "name": "The allotment", "when": "March to August", "line": "You drew the bench before you drew the beds.", "ink": "mint" },
+    { "name": "A campervan", "when": "May to October", "line": "A soft floor, no miles, and room for four.", "ink": "lilac" },
+    { "name": "A podcast", "when": "2 June", "line": "No episode. Nine guests, though.", "ink": "cornflower" },
+    { "name": "Welsh", "when": "January to March", "line": "Lesson one was how to ask somebody in for tea.", "ink": "raspberry" }
+  ],
+  "pages": [
+    { "view": "apart", "title": "Six plans that had *nothing to do* with each other", "body": "That is what I thought as well, and I was there for all of them. Lay the sheets on top of each other." },
+    { "view": "together", "title": "It was the same plan, *six times*", "body": "You kept looking for a way to get people round a table. Flour, a lawn, a bench among the beans, a van with four beds, nine guests, and a language to ask them in.\n\nThere is one chair left. The goose has seen it.", "proof": "opinion" }
+  ]
+}
