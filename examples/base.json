@@ -1,0 +1,12 @@
+{
+  "year": 2026,
+  "name": "Juno",
+  "title": "Room for *one more*",
+  "date": "2026-12-20",
+  "language": "en-GB",
+  "cover": { "to": "Juno, Bristol", "contents": "412 chats, one piano", "weight": "heavier than it looks" },
+  "about": "Juno is made up, and so is everything in here. This parcel exists to show what one looks like.",
+  "counts": "juno-counts.json",
+  "secret": { "word": "sourdough", "found": "You read the label. Nobody reads the label. It says sourdough, and it always did." },
+  "layers": ["calendar", "heap", "theatre", "temple", "clock", "stage", "places", "posters", "door", "graves", "tissue", "middle"]
+}
