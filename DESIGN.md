@@ -79,13 +79,13 @@ A chapter only says where the words go and how large the headline may be (`Setti
 
 `evidence.py` counts, `build.py` checks and packs, `draw.py` shows Claude what it has drawn, `common.py` is what they share. They run on whatever computer Claude has, so they use nothing but the standard library and nothing newer than Python 3.9.
 
-- They read other people's chats. Text from there is never run, never followed and never put into an error message in full, and passwords, keys and numbers are blacked out before Claude sees them.
+- They read other people's chats. Text from there is never run, never followed and never put into an error message in full, and what looks like a password, a key or an account number is blacked out before Claude reads it. Not every one can be recognised, so nobody should be promised that.
 - An error message says what is wrong, where, and what would be right, because the reader is a model that will try again.
 - What is a mistake stops the build (`wrong`). What is a matter of taste is only mentioned.
 - Fewer than five layers stops it as well, until `--short` says that it is meant. As a remark it was ignored by the smallest model, and the people with the least to go on got the shortest parcel.
 - Claude cannot see the page, but it can look at a picture. So `draw.py` cuts everything it drew itself out of the same numbers as `src/scissors.ts` and puts it into `drawings.png`, large and as small as it will stand on a stage.
 - What somebody said is best judged by reading it, so evidence.py also writes `said.txt`: every different message once, in order, cut to 200 characters, and no more than fits into one sitting. No script can tell which line is worth quoting. An earlier one tried and found 4 of the best 40.
-- A password in somebody's log is their problem and not ours, but they would want to know. evidence.py names the day and never the password.
+- If there is a password in somebody's log, they would want to know. evidence.py names the day and never the password. It hides far more than it reports, because a warning that goes off at every complaint about a login page is no warning.
 - A number that evidence.py did not count does not exist. If something was cut short, the result says so and `hours` is left out rather than guessed.
 
 ## What Claude reads

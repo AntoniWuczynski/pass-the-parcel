@@ -1,6 +1,8 @@
 import json
+import os
 from datetime import datetime
 from pathlib import Path
+from time import perf_counter
 from typing import cast
 
 import evidence
@@ -25,7 +27,9 @@ class Shelf:
 
     def read(self, *arguments: str) -> tuple[int, str]:
         self.monkeypatch.setattr("sys.argv", ["evidence.py", *arguments, "--out", str(self.folder / "out"), "--year", "2026"])
+        rights = os.umask(0o022)
         code = evidence.main()
+        _ = os.umask(rights)
         return code, self.capsys.readouterr().out
 
     @property
@@ -132,6 +136,17 @@ def test_an_export_in_several_parts(shelf: Shelf) -> None:
     assert "typed in on 2 July. It is blacked out here" in said
 
 
+def test_a_secret_is_blacked_out_wherever_it_stands(shelf: Shelf) -> None:
+    key = "-----BEGIN " + "PRIVATE KEY-----\nbm90aGluZw\n-----END PRIVATE KEY-----"
+    chat: Json = {"uuid": "c1", "name": "My password is Hunter2!! again", "chat_messages": [message("m1", "human", "2026-03-01T20:00:00Z", f"is this right\n{key}")]}
+    _ = shelf.put("data/conversations.json", json.dumps([chat]))
+    _, said = shelf.read("export", str(shelf.folder / "data"))
+    everything = said + "".join(path.read_text(encoding="utf-8") for path in (shelf.folder / "out").iterdir())
+    assert "is this right" in everything
+    assert "Hunter2" not in everything
+    assert "bm90" not in everything
+
+
 def typed(said: str, at: int, project: str) -> str:
     return json.dumps({"display": said, "timestamp": at, "project": project, "sessionId": "s"})
 
@@ -151,6 +166,8 @@ def test_what_was_typed_into_claude_code(shelf: Shelf) -> None:
     code, _ = shelf.read("code")
     assert code == 0
     assert shelf.said == ["fix the tests", "what does this mean", "/Users/you/a.txt is broken"]
+    # Claude Code keeps its own log for nobody else on the same computer either.
+    assert {path.stat().st_mode & 0o077 for path in (shelf.folder / "out").iterdir()} == {0}
     assert {name: sum(number(n) or 0 for n in items(months)) for name, months in table(shelf.counts["topics"]).items()} == {"harbour": 2, "no project": 1}
 
 
@@ -163,10 +180,17 @@ def test_what_was_typed_into_claude_code(shelf: Shelf) -> None:
         ("กินข้าว", "กิ น ข้ า ว"),
         ("look at /Users/you/a b.txt and https://x.org/y or C:\\temp\\z, and/or this", "look at b txt and or and or this"),
         ("run /clear", "run clear"),
+        ("見てhttps://x.org/y と", "見 て と"),
     ],
 )
 def test_words_in_any_script(said: str, words: str) -> None:
     assert evidence.bare(said) == words
+
+
+def test_a_pasted_wall_of_letters_takes_no_time() -> None:
+    start = perf_counter()
+    _ = evidence.bare("a1" * 50_000)
+    assert perf_counter() - start < 2
 
 
 def many(*texts: str) -> list[evidence.Said]:

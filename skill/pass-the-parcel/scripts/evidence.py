@@ -8,7 +8,8 @@
 
 The first three write counts.json, which goes into the parcel as it is, and said.jsonl, which `find` reads.
 From messages they also write said.txt, all of them on a few pages, for Claude to read.
-Nothing leaves this machine, and passwords are blacked out before anything is printed or written.
+This script sends nothing anywhere. Claude reads what it prints, and said.txt, like anything else in the conversation.
+What looks like a password is blacked out first, but not every one can be recognised.
 """
 
 from __future__ import annotations
@@ -42,7 +43,7 @@ LONGEST_NAME = 28
 STAMP = re.compile(r"(?:(\d{4})-)?(\d\d)-(\d\d)(?:[T ](\d\d):(\d\d)(?::\d\d)?(?:\.\d+)?)?\s*(Z|[+-]\d\d:?\d\d)?")
 # What Claude Code puts where something was pasted.
 PASTED = re.compile(r"\[(?:Pasted text|Image|\.\.\.Truncated text)[^\]]*\]")
-ADDRESS = re.compile(r"\w+://\S+|(?<!\S)['\"(]?(?:~|\.{1,2}|[A-Za-z]:)?[\\/][^\s\\/]+[\\/]\S*")
+ADDRESS = re.compile(r"[A-Za-z+.-]{1,20}://\S+|(?<!\S)['\"(]?(?:~|\.{1,2}|[A-Za-z]:)?[\\/][^\s\\/]+[\\/]\S*")
 # Thai, Lao, Burmese, Khmer, Japanese and Chinese put no spaces between words, so there every letter counts as one.
 UNSPACED = "\u0e00-\u0eff\u1000-\u109f\u1780-\u17ff\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff"
 
@@ -342,13 +343,16 @@ def main() -> int:
     tz, topics, rest = cast("str", args.tz), cast("Path | None", args.topics), cast("str", args.rest)
     if what == "find":
         return find(where, out)
+    if what == "code":
+        # Claude Code lets nobody else on this machine read its log, so nobody else reads the copy.
+        _ = os.umask(0o077)
 
     zone = zone_of(tz) if tz else None
     path = Path(where).expanduser()
     try:
         found = {"code": lambda: from_code(zone), "chats": lambda: from_chats(path, zone, year), "export": lambda: from_export(path, zone)}[what]()
         as_typed = sorted(one for one in found if one.at.year == year)
-        all_said = [one._replace(text=blacked_out(one.text)) for one in as_typed]
+        all_said = [one._replace(text=blacked_out(one.text), chat=blacked_out(one.chat), topic=blacked_out(one.topic)) for one in as_typed]
         missing = unfinished(path) if what == "chats" else []
         if topics:
             all_said = sort_by(topics, all_said, rest)
@@ -384,7 +388,7 @@ def main() -> int:
         print("\nEach chat counts once, when somebody last wrote in it. One that went on for weeks can hide in what looks like a silence.\n")
     else:
         digest(all_said)
-        given_away = [told(day) for day in sorted({one.at.date() for one in as_typed if is_secret(one.text)})]
+        given_away = [told(day) for day in sorted({one.at.date() for one, shown in zip(as_typed, everything) if shown.text != one.text and is_secret(one.text)})]
         if given_away:
             print(f"\nSomething that looks like a password or a key was typed in on {', '.join(given_away)}. It is blacked out here, but not where it came from.")
             print("When you hand over the parcel, tell them the days, so that they can change it.")
